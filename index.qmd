@@ -18,12 +18,33 @@ listing:
     <img src="assets/profile.jpg" alt="Foto de João Carvalho" class="hero-photo">
   </div>
   <div>
-    <div class="status-pill">● Disponível · Presencial (Maceió - AL), Híbrido ou Remoto</div>
+    <div class="status-pill"><span class="status-dot" aria-hidden="true"></span> Disponível · Presencial (Maceió - AL), Híbrido ou Remoto</div>
     <h1 class="hero-title">João Carvalho</h1>
-    <div class="hero-subtitle">Dados · Ciência de Dados · Análise de Dados · Machine Learning</div>
+    <div class="hero-subtitle">
+      <span class="hero-subtitle-prefix">Dados ·</span>
+      <span class="typewriter-text" id="hero-typewriter" data-words="Ciência de Dados|Análise de Dados|Machine Learning|Python &amp; BI">Ciência de Dados</span><span class="typewriter-cursor" aria-hidden="true"></span>
+    </div>
     <p class="hero-bio">
       Estudante de <strong>Engenharia de Software</strong> (UNIASSELVI) e <strong>Ciência de Dados</strong> (EBAC &amp; Udemy), com experiência prática em organização, tratamento e análise de dados no setor público (SEMGE — Maceió/AL). Desenvolvo soluções ponta a ponta com Python, SQL, BI, Machine Learning e deploy de aplicações web.
     </p>
+    <div class="hero-metrics" aria-label="Destaques profissionais">
+      <div class="metric-item">
+        <span class="metric-value">3+</span>
+        <span class="metric-label">Projetos End-to-End</span>
+      </div>
+      <div class="metric-item">
+        <span class="metric-value">2 Anos</span>
+        <span class="metric-label">Experiência em Dados</span>
+      </div>
+      <div class="metric-item">
+        <span class="metric-value">2 Idiomas</span>
+        <span class="metric-label">Inglês B2 · Alemão</span>
+      </div>
+      <div class="metric-item">
+        <span class="metric-value">Deploy</span>
+        <span class="metric-label">Apps em Produção</span>
+      </div>
+    </div>
     <div class="hero-meta">
       <span>📍 Maceió - AL</span>
       <span>📧 <a href="mailto:joaovmcarvalh0mcz@gmail.com">joaovmcarvalh0mcz@gmail.com</a></span>
