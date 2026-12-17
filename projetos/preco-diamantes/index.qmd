@@ -1,0 +1,40 @@
+---
+title: "Previsão de Preço de Venda de Diamantes"
+subtitle: "Comparação entre Regressão Linear Múltipla e Rede Neural Artificial (Keras/TensorFlow) com deploy em Flask."
+date: "2026-12-10"
+categories: [Regressão, Deep Learning, Keras, Flask]
+---
+
+[Ver código no GitHub](https://github.com/JoaoCarvalhomcz/Previsao-de-Preco-de-Diamantes){.btn .btn-primary .mb-3 target="_blank"}
+
+## Contexto e Problema de Negócio
+
+A precificação de diamantes depende de múltiplas variáveis físicas e gemológicas que interagem de maneira não linear — incluindo quilate (*carat*), corte, cor, claridade, dimensões físicas, simetria, polimento e certificações laboratoriais. Um modelo automatizado permite padronizar avaliações e apoiar decisões comerciais com agilidade.
+
+## Abordagem Técnica
+
+* **Base de dados (`diamonds.csv`):** Mais de **210 mil registros** após tratamento de nulos e remoção de dimensões zeradas (**210.513 linhas** e **24 atributos**).
+* **Pré-processamento:** Codificação de variáveis categóricas com `LabelEncoder` (artefatos salvos em `.joblib`), seleção estatística de atributos (`f_regression`) e divisão `80%` treino (`168.410`) / `20%` teste (`42.103`).
+* **Modelos avaliados:**
+  * **Regressão Linear Múltipla (`LinearRegression`)** como baseline.
+  * **Rede Neural Artificial (`Sequential` em TensorFlow/Keras)** treinada por 50 épocas (`tf_m_1.0.0.h5`).
+* **Deploy:** Aplicação web em **Flask** (`app/main.py` e `app/model/model.py`) disponível em **Português (`Projeto_PT/`)** e **Inglês (`Project Code/`)**.
+
+## Resultados
+
+| Modelo | Biblioteca | R² (Conjunto de Teste) |
+| :--- | :--- | :---: |
+| Regressão Linear Múltipla | Scikit-Learn | **64,34%** |
+| Rede Neural Artificial (RNA) | TensorFlow / Keras | **74,19%** |
+
+A Rede Neural capturou relações não lineares entre os atributos gemológicos, elevando o poder explicativo ($R^2$) em quase 10 pontos percentuais sobre o baseline linear.
+
+## Tecnologias Utilizadas
+
+::: {.badge-row}
+[Python]{.tech-pill}
+[TensorFlow / Keras]{.tech-pill}
+[Scikit-Learn]{.tech-pill}
+[Pandas]{.tech-pill}
+[Flask]{.tech-pill}
+:::

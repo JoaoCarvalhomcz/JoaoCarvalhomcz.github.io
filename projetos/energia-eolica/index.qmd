@@ -1,0 +1,33 @@
+---
+title: "Previsão de Geração de Energia Eólica"
+subtitle: "Séries temporais e regressão com XGBoost para estimar potência elétrica ativa e deploy em Flask."
+date: "2026-12-01"
+categories: [Regressão, Séries Temporais, XGBoost, Flask]
+---
+
+[Ver código no GitHub](https://github.com/JoaoCarvalhomcz/Previs-o-de-Energia-E-lica){.btn .btn-primary .mb-3 target="_blank"}
+
+## Contexto e Problema de Negócio
+
+A energia eólica é uma das fontes renováveis que mais cresce no mundo, mas sua principal limitação é a **intermitência do vento**. Para operadores do sistema elétrico, geradores e comercializadoras, prever a geração com acurácia é essencial para:
+
+* Equilibrar o despacho de outras usinas na rede elétrica;
+* Mitigar penalidades financeiras por desvios contratuais;
+* Planejar manutenções preventivas em janelas de baixo vento.
+
+## Abordagem Técnica
+
+* **Base de dados (`Turbine_Data.csv`):** Telemetria de um aerogerador com mais de **118 mil registros temporais** coletados a cada 10 minutos.
+* **Engenharia de atributos:** Extração de features temporais e preparação do pipeline em notebook (`XGB_energy.ipynb`) e script executável (`empy.py`).
+* **Modelagem:** Treinamento de modelo **Extreme Gradient Boosting (`XGBoost Regressor`)** serializado (`model2.pkl`).
+* **Deploy:** Aplicação web interativa em **Flask** (`app/app.py`, `app/model.py`) para inferência em tempo real.
+
+## Tecnologias Utilizadas
+
+::: {.badge-row}
+[Python]{.tech-pill}
+[XGBoost]{.tech-pill}
+[Pandas]{.tech-pill}
+[NumPy]{.tech-pill}
+[Flask]{.tech-pill}
+:::

@@ -1,0 +1,41 @@
+---
+title: "João Carvalho"
+subtitle: "Ciência de Dados · Machine Learning · Python"
+page-layout: full
+toc: false
+about:
+  id: hero-heading
+  template: solana
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/JoaoCarvalhomcz
+    - icon: folder2-open
+      text: Ver Projetos
+      href: projetos.qmd
+listing:
+  id: featured-projects
+  contents: "projetos/*/index.qmd"
+  type: grid
+  grid-columns: 3
+  sort: "date desc"
+  max-items: 6
+  fields: [title, subtitle, categories, date]
+---
+
+::: {#hero-heading}
+
+Olá! Sou **João Carvalho**, profissional focado em **Ciência de Dados, Machine Learning e Analytics**.
+
+Desenvolvo soluções completas de ponta a ponta — da exploração e tratamento de dados à modelagem preditiva e publicação de aplicações web interativas com **Python**, **Scikit-Learn**, **TensorFlow/Keras**, **XGBoost** e **Flask**.
+
+:::
+
+---
+
+## Projetos em Destaque
+
+::: {#featured-projects}
+:::
+
+[Explorar todos os projetos →](projetos.qmd){.btn .btn-outline-primary .mt-2}

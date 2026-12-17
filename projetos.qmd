@@ -1,0 +1,18 @@
+---
+title: "Projetos"
+subtitle: "Estudos de caso completos em Ciência de Dados, Machine Learning, NLP e Deploy."
+page-layout: full
+toc: false
+listing:
+  contents: "projetos/*/index.qmd"
+  type: grid
+  grid-columns: 3
+  sort: "date desc"
+  categories: true
+  sort-ui: true
+  filter-ui: true
+  fields: [title, subtitle, categories, date]
+---
+
+Use os filtros por categoria ou a barra de busca acima para navegar entre os projetos.
+Cada estudo de caso apresenta o contexto de negócio, a abordagem técnica, os resultados obtidos e o link direto para o repositório no GitHub.

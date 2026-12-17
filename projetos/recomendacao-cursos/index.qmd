@@ -1,0 +1,32 @@
+---
+title: "Sistema de Recomendação de Cursos da Udemy"
+subtitle: "Motor de recomendação baseado em conteúdo (NLP + Similaridade do Cosseno), EDA e painel analítico em Flask."
+date: "2026-12-17"
+categories: [NLP, Recomendação, EDA, Flask]
+---
+
+[Ver código no GitHub](https://github.com/JoaoCarvalhomcz/Sistema-de-Recomendacao-de-Cursos){.btn .btn-primary .mb-3 target="_blank"}
+
+## Contexto e Problema de Negócio
+
+Em catálogos com milhares de cursos, ajudar o usuário a descobrir conteúdos relevantes reduz o atrito de busca e aumenta a conversão. Além da recomendação para o aluno, gestores de catálogo precisam acompanhar métricas por categoria, nível de dificuldade, inscritos e receita estimada.
+
+## Abordagem Técnica
+
+* **Análise Exploratória (`EDA on UdemyDataset.ipynb`):** Investigação de categorias, níveis, preços, número de inscritos, lucro estimado e extração de palavras-chave mais frequentes.
+* **Motor de Recomendação (`Course Recommendation System.ipynb`):**
+  * Limpeza de títulos com `neattext` (remoção de *stopwords* e caracteres especiais).
+  * Vetorização de texto com `CountVectorizer`.
+  * Cálculo da **Similaridade do Cosseno** (`cosine_similarity`) para retornar os **6 cursos mais próximos** ao título pesquisado (com busca por popularidade como *fallback* para termos parciais).
+* **Deploy e Dashboard (`app.py`, `dashboard.py`):** Aplicação web em **Flask** com página de recomendações e painel analítico interativo em **Chart.js** (`/dashboard`), mantida em **Português (`Projeto_PT/`)** e **Inglês (`Code Files/`)**.
+
+## Tecnologias Utilizadas
+
+::: {.badge-row}
+[Python]{.tech-pill}
+[Scikit-Learn]{.tech-pill}
+[NeatText]{.tech-pill}
+[Pandas]{.tech-pill}
+[Flask]{.tech-pill}
+[Chart.js]{.tech-pill}
+:::

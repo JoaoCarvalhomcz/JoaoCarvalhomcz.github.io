@@ -1,0 +1,37 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "João Carvalho"
+  description: "Portfólio de Ciência de Dados, Machine Learning e Analytics"
+  site-url: "https://joaocarvalhomcz.github.io"
+  repo-url: "https://github.com/JoaoCarvalhomcz/JoaoCarvalhomcz.github.io"
+  search:
+    location: navbar
+    type: overlay
+  navbar:
+    left:
+      - text: "Início"
+        href: index.qmd
+      - text: "Projetos"
+        href: projetos.qmd
+      - text: "Sobre"
+        href: sobre.qmd
+    right:
+      - icon: github
+        href: https://github.com/JoaoCarvalhomcz
+        aria-label: GitHub
+  page-footer:
+    left: "© 2026 João Carvalho · Portfólio de Ciência de Dados"
+    right: "Feito com [Quarto](https://quarto.org/) e hospedado no GitHub Pages"
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    css: styles.css
+    toc: true
+    smooth-scroll: true
+    code-copy: true

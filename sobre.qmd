@@ -1,0 +1,19 @@
+---
+title: "Sobre Mim"
+toc: true
+---
+
+Sou **João Carvalho**, entusiasta e praticante de **Ciência de Dados e Machine Learning**, focado em transformar dados brutos em modelos preditivos, análises acionáveis e aplicações prontas para uso.
+
+## Stack Técnica
+
+* **Linguagens & Dados:** Python, Pandas, NumPy, SQL
+* **Machine Learning & Deep Learning:** Scikit-Learn, XGBoost, TensorFlow / Keras
+* **NLP & Sistemas de Recomendação:** NeatText, CountVectorizer / TF-IDF, Similaridade do Cosseno
+* **Visualização & Web Apps:** Matplotlib, Seaborn, Chart.js, Flask
+
+## Contato
+
+* **GitHub:** [github.com/JoaoCarvalhomcz](https://github.com/JoaoCarvalhomcz)
+* **LinkedIn:** *(adicione aqui o seu link do LinkedIn)*
+* **E-mail:** *(adicione aqui o seu e-mail de contato)*
