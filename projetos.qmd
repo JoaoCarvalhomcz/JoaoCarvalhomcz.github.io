@@ -1,6 +1,6 @@
 ---
 title: "Projetos"
-subtitle: "Estudos de caso completos em Ciência de Dados, Machine Learning, NLP e Deploy."
+subtitle: "Estudos de caso completos em Ciência de Dados, Machine Learning, Deep Learning, NLP e Deploy."
 page-layout: full
 toc: false
 listing:
@@ -11,8 +11,7 @@ listing:
   categories: true
   sort-ui: true
   filter-ui: true
-  fields: [title, subtitle, categories, date]
+  fields: [image, title, subtitle, categories, date]
 ---
 
-Use os filtros por categoria ou a barra de busca acima para navegar entre os projetos.
-Cada estudo de caso apresenta o contexto de negócio, a abordagem técnica, os resultados obtidos e o link direto para o repositório no GitHub.
+Use os filtros por categoria ou a barra de busca acima para navegar entre os projetos. Cada estudo de caso apresenta o problema de negócio, metodologia, métricas e link direto para o repositório no GitHub.

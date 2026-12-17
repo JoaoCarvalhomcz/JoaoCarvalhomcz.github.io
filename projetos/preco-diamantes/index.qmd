@@ -2,8 +2,11 @@
 title: "Previsão de Preço de Venda de Diamantes"
 subtitle: "Comparação entre Regressão Linear Múltipla e Rede Neural Artificial (Keras/TensorFlow) com deploy em Flask."
 date: "2026-12-10"
+image: cover.jpg
 categories: [Regressão, Deep Learning, Keras, Flask]
 ---
+
+![](cover.jpg){.img-fluid .rounded-3 .mb-4}
 
 [Ver código no GitHub](https://github.com/JoaoCarvalhomcz/Previsao-de-Preco-de-Diamantes){.btn .btn-primary .mb-3 target="_blank"}
 

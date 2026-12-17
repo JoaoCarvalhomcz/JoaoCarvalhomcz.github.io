@@ -1,18 +1,7 @@
 ---
-title: "João Carvalho"
-subtitle: "Ciência de Dados · Machine Learning · Python"
+pagetitle: "João Carvalho | Ciência de Dados & Machine Learning"
 page-layout: full
 toc: false
-about:
-  id: hero-heading
-  template: solana
-  links:
-    - icon: github
-      text: GitHub
-      href: https://github.com/JoaoCarvalhomcz
-    - icon: folder2-open
-      text: Ver Projetos
-      href: projetos.qmd
 listing:
   id: featured-projects
   contents: "projetos/*/index.qmd"
@@ -20,22 +9,118 @@ listing:
   grid-columns: 3
   sort: "date desc"
   max-items: 6
-  fields: [title, subtitle, categories, date]
+  fields: [image, title, subtitle, categories, date]
 ---
 
-::: {#hero-heading}
+```{=html}
+<section class="hero-card">
+  <div class="hero-photo-wrap">
+    <img src="assets/profile.jpg" alt="Foto de João Carvalho" class="hero-photo">
+  </div>
+  <div>
+    <div class="status-pill">● Disponível · Presencial (Maceió - AL), Híbrido ou Remoto</div>
+    <h1 class="hero-title">João Carvalho</h1>
+    <div class="hero-subtitle">Dados · Ciência de Dados · Análise de Dados · Machine Learning</div>
+    <p class="hero-bio">
+      Estudante de <strong>Engenharia de Software</strong> (UNIASSELVI) e <strong>Ciência de Dados</strong> (EBAC &amp; Udemy), com experiência prática em organização, tratamento e análise de dados no setor público (SEMGE — Maceió/AL). Desenvolvo soluções ponta a ponta com Python, SQL, BI, Machine Learning e deploy de aplicações web.
+    </p>
+    <div class="hero-meta">
+      <span>📍 Maceió - AL</span>
+      <span>📧 <a href="mailto:joaovmcarvalh0mcz@gmail.com">joaovmcarvalh0mcz@gmail.com</a></span>
+      <span>📱 <a href="https://wa.me/5582991176049" target="_blank">(82) 9 9117-6049</a></span>
+      <span>🌐 Inglês B2 · Alemão (Iniciante)</span>
+    </div>
+    <div class="hero-actions">
+      <a class="btn-purple" href="https://www.linkedin.com/in/jo%C3%A3o-carvalho-953709232/" target="_blank">LinkedIn</a>
+      <a class="btn-purple" href="https://github.com/JoaoCarvalhomcz" target="_blank">GitHub</a>
+      <a class="btn-ghost" href="assets/CV_Joao_Carvalho_PT.pdf" target="_blank">📄 Baixar CV (PT-BR)</a>
+      <a class="btn-ghost" href="curriculo.html">🌎 Resume (PT / EN)</a>
+      <a class="btn-ghost" href="https://drive.google.com/drive/folders/1sLCxk2Ohz9tqu3aDtisws3luQFr7nc0k?usp=sharing" target="_blank">🤖 Cursos de IA</a>
+      <a class="btn-ghost" href="https://wa.me/5582991176049" target="_blank">💬 WhatsApp</a>
+    </div>
+  </div>
+</section>
+```
 
-Olá! Sou **João Carvalho**, profissional focado em **Ciência de Dados, Machine Learning e Analytics**.
-
-Desenvolvo soluções completas de ponta a ponta — da exploração e tratamento de dados à modelagem preditiva e publicação de aplicações web interativas com **Python**, **Scikit-Learn**, **TensorFlow/Keras**, **XGBoost** e **Flask**.
-
-:::
-
----
-
-## Projetos em Destaque
+## Projetos em Destaque {.section-heading}
 
 ::: {#featured-projects}
 :::
 
-[Explorar todos os projetos →](projetos.qmd){.btn .btn-outline-primary .mt-2}
+[Ver catálogo completo de projetos →](projetos.qmd){.btn .btn-outline-primary .mt-2}
+
+## Competências Técnicas {.section-heading}
+
+```{=html}
+<div class="skills-grid">
+  <div class="skill-box">
+    <h3>Principais Competências</h3>
+    <div class="pill-list">
+      <span class="tech-pill">Python</span>
+      <span class="tech-pill">SQL</span>
+      <span class="tech-pill">Pandas</span>
+      <span class="tech-pill">NumPy</span>
+      <span class="tech-pill">Scikit-learn</span>
+      <span class="tech-pill">Power BI</span>
+      <span class="tech-pill">Looker Studio</span>
+      <span class="tech-pill">Git / GitHub</span>
+    </div>
+  </div>
+
+  <div class="skill-box">
+    <h3>Análise, Dados &amp; Visualização</h3>
+    <div class="pill-list">
+      <span class="tech-pill">R</span>
+      <span class="tech-pill">Tableau</span>
+      <span class="tech-pill">PostgreSQL</span>
+      <span class="tech-pill">MySQL</span>
+      <span class="tech-pill">SciPy</span>
+      <span class="tech-pill">Matplotlib</span>
+      <span class="tech-pill">Seaborn</span>
+      <span class="tech-pill">Plotly</span>
+      <span class="tech-pill">Dash / Streamlit</span>
+      <span class="tech-pill">APIs &amp; Web Scraping</span>
+    </div>
+  </div>
+
+  <div class="skill-box">
+    <h3>Deep Learning &amp; Engenharia</h3>
+    <div class="pill-list">
+      <span class="tech-pill">XGBoost</span>
+      <span class="tech-pill">TensorFlow</span>
+      <span class="tech-pill">Keras</span>
+      <span class="tech-pill">Spark</span>
+      <span class="tech-pill">BigQuery</span>
+      <span class="tech-pill">MLflow</span>
+      <span class="tech-pill">Airflow</span>
+      <span class="tech-pill">Flask</span>
+    </div>
+  </div>
+
+  <div class="skill-box">
+    <h3>Ferramentas &amp; Automação</h3>
+    <div class="pill-list">
+      <span class="tech-pill">Jupyter Notebook / Lab</span>
+      <span class="tech-pill">Google Colab</span>
+      <span class="tech-pill">pytest</span>
+      <span class="tech-pill">logging</span>
+      <span class="tech-pill">conda / venv</span>
+      <span class="tech-pill">n8n</span>
+    </div>
+  </div>
+</div>
+```
+
+## Trajetória & Formação {.section-heading}
+
+```{=html}
+<div class="info-card">
+  <h3>SEMGE — Secretaria Municipal de Gestão de Pessoas e Patrimônio · Estagiário</h3>
+  <div class="info-period">Maceió/AL · Fev/2024 – Fev/2026</div>
+  <p style="margin-bottom:0; color:#d1d5db;">
+    Coleta, organização, conferência e análise de dados para relatórios gerenciais e suporte à tomada de decisão, além de melhoria de fluxos internos e apoio em apresentações institucionais.
+  </p>
+</div>
+```
+
+[Ver experiência completa, formação e certificados →](sobre.qmd){.btn .btn-outline-primary .mt-1}

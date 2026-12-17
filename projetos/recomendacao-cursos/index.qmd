@@ -2,8 +2,11 @@
 title: "Sistema de Recomendação de Cursos da Udemy"
 subtitle: "Motor de recomendação baseado em conteúdo (NLP + Similaridade do Cosseno), EDA e painel analítico em Flask."
 date: "2026-12-17"
+image: cover.jpg
 categories: [NLP, Recomendação, EDA, Flask]
 ---
+
+![](cover.jpg){.img-fluid .rounded-3 .mb-4}
 
 [Ver código no GitHub](https://github.com/JoaoCarvalhomcz/Sistema-de-Recomendacao-de-Cursos){.btn .btn-primary .mb-3 target="_blank"}
 

@@ -1,0 +1,101 @@
+---
+title: "Currículo / Resume"
+subtitle: "Versão completa em Português (PT-BR) e Inglês (EN)."
+toc: false
+---
+
+```{=html}
+<div class="hero-actions no-print" style="margin-bottom: 1.5rem;">
+  <a class="btn-purple" href="assets/CV_Joao_Carvalho_PT.pdf" target="_blank">📄 Baixar CV Original (PDF — PT-BR)</a>
+  <button class="btn-ghost" onclick="window.print()" style="cursor:pointer;">🖨️ Salvar / Imprimir esta aba como PDF</button>
+  <a class="btn-ghost" href="https://drive.google.com/drive/folders/1sLCxk2Ohz9tqu3aDtisws3luQFr7nc0k?usp=sharing" target="_blank">🤖 Cursos de IA</a>
+</div>
+```
+
+::: {.panel-tabset}
+
+## 🇧🇷 Português (PT-BR)
+
+### **JOÃO CARVALHO**
+**DADOS | CIÊNCIA DE DADOS | ANÁLISE DE DADOS | MACHINE LEARNING**  
+Maceió - AL · (82) 9 9117-6049 · [joaovmcarvalh0mcz@gmail.com](mailto:joaovmcarvalh0mcz@gmail.com)  
+[LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-carvalho-953709232/) · [GitHub](https://github.com/JoaoCarvalhomcz) · [Portfólio](https://joaocarvalhomcz.github.io)
+
+#### Resumo Profissional
+Estudante de Engenharia de Software e Ciência de Dados, com experiência em organização, tratamento e análise de informações no setor público e desenvolvimento de projetos acadêmicos utilizando Python, SQL, ferramentas de BI e Machine Learning. Conhecimentos em análise exploratória, visualização de dados, modelos preditivos e construção de dashboards. Busco oportunidade na área de Dados para aplicar conhecimentos técnicos na solução de problemas de negócio e evoluir profissionalmente em Data Analytics e Data Science.
+
+#### Competências Técnicas
+* **Principais competências:** Python, SQL, Pandas, NumPy, Scikit-learn, Power BI / Looker Studio e Git/GitHub.
+* **Conhecimentos complementares:** R, Tableau, PostgreSQL, MySQL, SciPy, Matplotlib, Seaborn, Plotly, Dash/Streamlit, APIs e web scraping.
+* **Familiaridade/noções:** Spark, TensorFlow, Keras, BigQuery, MLflow e Airflow.
+* **Outros:** Jupyter Notebook/Lab, Google Colab, pytest, logging, ambientes conda/venv e n8n.
+
+#### Projetos em Destaque
+* **Previsão de Energia Eólica (XGBoost + Flask):** Previsão da potência ativa em aerogeradores com alta variabilidade utilizando XGBoost com séries temporais e deploy web em Flask. ([GitHub](https://github.com/JoaoCarvalhomcz/Previs-o-de-Energia-E-lica))
+* **Previsão de Preço de Diamantes (ML + Deep Learning + Flask):** Comparação entre Regressão Linear Múltipla ($R^2 = 64{,}34\%$) e Rede Neural Keras ($R^2 = 74{,}19\%$) em +210 mil registros com app Flask. ([GitHub](https://github.com/JoaoCarvalhomcz/Previsao-de-Preco-de-Diamantes))
+* **Sistema de Recomendação de Cursos (NLP + Flask + Dashboard):** Motor baseado em conteúdo com Similaridade do Cosseno, EDA e painel interativo em Chart.js. ([GitHub](https://github.com/JoaoCarvalhomcz/Sistema-de-Recomendacao-de-Cursos))
+
+#### Experiência Profissional
+**SEMGE — Secretaria Municipal de Gestão de Pessoas e Patrimônio | Estagiário**  
+*Maceió/AL · Fev/2024 – Fev/2026*
+
+* Apoio na coleta, organização e análise de dados para elaboração de relatórios gerenciais e suporte à tomada de decisão.
+* Conferência, organização e tratamento de informações utilizadas em processos administrativos.
+* Organização de documentos e informações, contribuindo para maior agilidade no acesso e recuperação de dados pelas equipes.
+* Identificação de oportunidades de melhoria em fluxos internos, contribuindo para maior eficiência operacional.
+* Apoio na elaboração de apresentações e materiais informativos e na comunicação com outras secretarias e com o público.
+
+#### Formação
+* **Engenharia de Software (Bacharelado)** | UNIASSELVI | Fev/2023 – Dez/2027 (previsão)
+* **Ciência de Dados (Curso Livre)** | EBAC — Escola Britânica de Artes Criativas e Tecnologia | Ago/2024 – Dez/2027 (previsão)
+* **Ciência de Dados (Curso Livre)** | Udemy | Início Mai/2025
+
+#### Idiomas & Informações Adicionais
+* **Idiomas:** Inglês (B2) · Alemão (Iniciante)
+* **Cursos de IA:** [Ver certificados](https://drive.google.com/drive/folders/1sLCxk2Ohz9tqu3aDtisws3luQFr7nc0k?usp=sharing)
+* **Disponibilidade:** Trabalho Presencial (Maceió - AL), Híbrido ou Remoto.
+
+---
+
+## 🇺🇸 English (Resume)
+
+### **JOÃO CARVALHO**
+**DATA | DATA SCIENCE | DATA ANALYTICS | MACHINE LEARNING**  
+Maceió, AL — Brazil · +55 (82) 9 9117-6049 · [joaovmcarvalh0mcz@gmail.com](mailto:joaovmcarvalh0mcz@gmail.com)  
+[LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-carvalho-953709232/) · [GitHub](https://github.com/JoaoCarvalhomcz) · [Portfolio](https://joaocarvalhomcz.github.io)
+
+#### Professional Summary
+Software Engineering and Data Science student with hands-on experience in data organization, processing, and analysis in the public sector, alongside end-to-end academic and portfolio projects using Python, SQL, BI tools, and Machine Learning. Skilled in exploratory data analysis (EDA), data visualization, predictive modeling, and dashboard development. Seeking an opportunity in Data Analytics or Data Science to solve business problems and grow professionally.
+
+#### Technical Skills
+* **Core Skills:** Python, SQL, Pandas, NumPy, Scikit-learn, Power BI / Looker Studio, Git / GitHub.
+* **Complementary Skills:** R, Tableau, PostgreSQL, MySQL, SciPy, Matplotlib, Seaborn, Plotly, Dash / Streamlit, APIs, Web Scraping.
+* **Familiarity:** Apache Spark, TensorFlow, Keras, BigQuery, MLflow, Apache Airflow.
+* **Tools & Automation:** Jupyter Notebook / Lab, Google Colab, pytest, logging, conda / venv, n8n.
+
+#### Featured Projects
+* **Wind Energy Generation Forecasting (XGBoost + Flask):** Built a time-series XGBoost Regressor on 118k+ turbine telemetry records to forecast active power generation, deployed as a Flask web application. ([GitHub](https://github.com/JoaoCarvalhomcz/Previs-o-de-Energia-E-lica))
+* **Diamond Sales Price Prediction (ML + Deep Learning + Flask):** Compared Multiple Linear Regression ($R^2 = 64.34\%$) against a TensorFlow/Keras Neural Network ($R^2 = 74.19\%$) on 210k+ records, deployed with Flask. ([GitHub](https://github.com/JoaoCarvalhomcz/Previsao-de-Preco-de-Diamantes))
+* **Course Recommendation System (NLP + Flask + Dashboard):** Built a content-based recommender using NeatText, CountVectorizer, and Cosine Similarity with an interactive Chart.js analytics dashboard in Flask. ([GitHub](https://github.com/JoaoCarvalhomcz/Sistema-de-Recomendacao-de-Cursos))
+
+#### Professional Experience
+**SEMGE — Municipal Secretariat of People Management and Assets | Intern**  
+*Maceió, AL — Brazil · Feb 2024 – Feb 2026*
+
+* Supported data collection, organization, and analysis to produce management reports and support decision-making.
+* Audited, structured, and processed data used across administrative workflows.
+* Organized institutional documents and records, improving speed of access and data retrieval across teams.
+* Identified improvement opportunities in internal workflows, contributing to greater operational efficiency.
+* Assisted in preparing executive presentations, informational materials, and interdepartmental communications.
+
+#### Education
+* **B.Sc. in Software Engineering** | UNIASSELVI | Feb 2023 – Dec 2027 (Expected)
+* **Data Science Program** | EBAC — British School of Creative Arts & Technology | Aug 2024 – Dec 2027 (Expected)
+* **Data Science Real-Life Projects** | Udemy | May 2025 – Present
+
+#### Languages & Additional Info
+* **Languages:** Portuguese (Native) · English (B2 — Upper Intermediate) · German (Beginner)
+* **AI Courses & Certificates:** [View Certificates](https://drive.google.com/drive/folders/1sLCxk2Ohz9tqu3aDtisws3luQFr7nc0k?usp=sharing)
+* **Availability:** On-site (Maceió - AL), Hybrid, or Remote.
+
+:::

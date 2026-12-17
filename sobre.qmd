@@ -1,19 +1,69 @@
 ---
-title: "Sobre Mim"
+title: "Sobre & Experiência"
+subtitle: "Trajetória profissional, formação acadêmica, cursos de IA e contato."
 toc: true
 ---
 
-Sou **João Carvalho**, entusiasta e praticante de **Ciência de Dados e Machine Learning**, focado em transformar dados brutos em modelos preditivos, análises acionáveis e aplicações prontas para uso.
+## Resumo Profissional
 
-## Stack Técnica
+Estudante de **Engenharia de Software** e **Ciência de Dados**, com experiência em organização, tratamento e análise de informações no setor público e desenvolvimento de projetos práticos utilizando **Python**, **SQL**, ferramentas de **BI** e **Machine Learning**. Conhecimentos em análise exploratória, visualização de dados, modelos preditivos e construção de dashboards.
 
-* **Linguagens & Dados:** Python, Pandas, NumPy, SQL
-* **Machine Learning & Deep Learning:** Scikit-Learn, XGBoost, TensorFlow / Keras
-* **NLP & Sistemas de Recomendação:** NeatText, CountVectorizer / TF-IDF, Similaridade do Cosseno
-* **Visualização & Web Apps:** Matplotlib, Seaborn, Chart.js, Flask
+Busco oportunidade na área de Dados (**Presencial em Maceió - AL, Híbrido ou Remoto**) para aplicar conhecimentos técnicos na solução de problemas de negócio e evoluir profissionalmente em **Data Analytics** e **Data Science**.
 
-## Contato
+---
 
+## Experiência Profissional
+
+::: {.info-card}
+### SEMGE — Secretaria Municipal de Gestão de Pessoas e Patrimônio | Estagiário
+[Maceió/AL · Fev/2024 – Fev/2026]{.info-period}
+
+* Apoio na coleta, organização e análise de dados para elaboração de relatórios gerenciais e suporte à tomada de decisão.
+* Conferência, organização e tratamento de informações utilizadas em processos administrativos.
+* Organização de documentos e informações, contribuindo para maior agilidade no acesso e recuperação de dados pelas equipes.
+* Identificação de oportunidades de melhoria em fluxos internos, contribuindo para maior eficiência operacional.
+* Apoio na elaboração de apresentações e materiais informativos e na comunicação com outras secretarias e com o público.
+:::
+
+---
+
+## Formação Acadêmica & Cursos
+
+::: {.info-card}
+### Engenharia de Software (Bacharelado) — UNIASSELVI
+[Fev/2023 – Dez/2027 (previsão)]{.info-period}
+:::
+
+::: {.info-card}
+### Ciência de Dados (Curso Livre) — EBAC
+[Escola Britânica de Artes Criativas e Tecnologia · Ago/2024 – Dez/2027 (previsão)]{.info-period}
+:::
+
+::: {.info-card}
+### Ciência de Dados (Curso Livre) — Udemy
+[Início: Mai/2025 · Projetos práticos de Analytics, ML e Deep Learning]{.info-period}
+:::
+
+::: {.info-card}
+### Cursos e Certificados de Inteligência Artificial
+[Portfólio de certificações e treinamentos complementares em IA]{.info-period}
+
+[Acessar pasta de Cursos de IA (Google Drive) →](https://drive.google.com/drive/folders/1sLCxk2Ohz9tqu3aDtisws3luQFr7nc0k?usp=sharing){.btn .btn-purple target="_blank"}
+:::
+
+---
+
+## Idiomas
+
+* **Inglês:** Nível B2 (Intermediário-Avançado)
+* **Alemão:** Iniciante
+
+---
+
+## Contato Direto
+
+* **E-mail:** [joaovmcarvalh0mcz@gmail.com](mailto:joaovmcarvalh0mcz@gmail.com)
+* **Telefone / WhatsApp:** [(82) 9 9117-6049](https://wa.me/5582991176049)
+* **LinkedIn:** [linkedin.com/in/joão-carvalho-953709232](https://www.linkedin.com/in/jo%C3%A3o-carvalho-953709232/)
 * **GitHub:** [github.com/JoaoCarvalhomcz](https://github.com/JoaoCarvalhomcz)
-* **LinkedIn:** *(adicione aqui o seu link do LinkedIn)*
-* **E-mail:** *(adicione aqui o seu e-mail de contato)*
+* **Localização:** Maceió - AL *(Presencial, Híbrido ou Remoto)*

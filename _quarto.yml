@@ -1,37 +1,51 @@
 project:
   type: website
   output-dir: _site
+  resources:
+    - "assets/**"
 
 website:
   title: "João Carvalho"
-  description: "Portfólio de Ciência de Dados, Machine Learning e Analytics"
+  description: "Portfólio de Ciência de Dados, Análise de Dados e Machine Learning — João Carvalho"
   site-url: "https://joaocarvalhomcz.github.io"
   repo-url: "https://github.com/JoaoCarvalhomcz/JoaoCarvalhomcz.github.io"
   search:
     location: navbar
     type: overlay
   navbar:
+    pinned: true
     left:
       - text: "Início"
         href: index.qmd
       - text: "Projetos"
         href: projetos.qmd
-      - text: "Sobre"
+      - text: "Sobre & Experiência"
         href: sobre.qmd
+      - text: "Currículo (PT/EN)"
+        href: curriculo.qmd
     right:
       - icon: github
         href: https://github.com/JoaoCarvalhomcz
         aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/jo%C3%A3o-carvalho-953709232/
+        aria-label: LinkedIn
+      - icon: envelope-fill
+        href: mailto:joaovmcarvalh0mcz@gmail.com
+        aria-label: E-mail
   page-footer:
-    left: "© 2026 João Carvalho · Portfólio de Ciência de Dados"
-    right: "Feito com [Quarto](https://quarto.org/) e hospedado no GitHub Pages"
+    left: "© 2026 João Carvalho · Maceió - AL"
+    right: "GitHub · LinkedIn · joaovmcarvalh0mcz@gmail.com"
 
 format:
   html:
-    theme:
-      light: cosmo
-      dark: darkly
+    theme: darkly
     css: styles.css
     toc: true
     smooth-scroll: true
     code-copy: true
+    include-in-header:
+      text: |
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">

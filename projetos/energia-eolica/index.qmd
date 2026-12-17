@@ -2,8 +2,11 @@
 title: "Previsão de Geração de Energia Eólica"
 subtitle: "Séries temporais e regressão com XGBoost para estimar potência elétrica ativa e deploy em Flask."
 date: "2026-12-01"
+image: cover.jpg
 categories: [Regressão, Séries Temporais, XGBoost, Flask]
 ---
+
+![](cover.jpg){.img-fluid .rounded-3 .mb-4}
 
 [Ver código no GitHub](https://github.com/JoaoCarvalhomcz/Previs-o-de-Energia-E-lica){.btn .btn-primary .mb-3 target="_blank"}
 
