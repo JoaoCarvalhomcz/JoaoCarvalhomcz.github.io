@@ -6,22 +6,36 @@ image: cover.jpg
 categories: [NLP, Recomendação, EDA, Flask]
 ---
 
-![](cover.jpg){.img-fluid .rounded-3 .mb-4}
+![](cover.jpg){.img-fluid .rounded-3 .mb-3}
 
-[Ver código no GitHub](https://github.com/JoaoCarvalhomcz/Sistema-de-Recomendacao-de-Cursos){.btn .btn-primary .mb-3 target="_blank"}
+```{=html}
+<div class="hero-actions" style="margin-bottom: 1.75rem;">
+  <a class="btn-purple" href="https://github.com/JoaoCarvalhomcz/Sistema-de-Recomendacao-de-Cursos" target="_blank">Repositório no GitHub</a>
+  <a class="btn-ghost" href="https://github.com/JoaoCarvalhomcz/Sistema-de-Recomendacao-de-Cursos/blob/main/Projeto_PT/Course%20Recommendation%20System.ipynb" target="_blank">📓 Notebook Recomendação</a>
+  <a class="btn-ghost" href="https://github.com/JoaoCarvalhomcz/Sistema-de-Recomendacao-de-Cursos/blob/main/Projeto_PT/EDA%20on%20UdemyDataset.ipynb" target="_blank">📊 Notebook EDA</a>
+  <a class="btn-ghost" href="https://github.com/JoaoCarvalhomcz/Sistema-de-Recomendacao-de-Cursos/blob/main/Projeto_PT/app.py" target="_blank">🌐 App &amp; Dashboard Flask</a>
+</div>
+```
 
 ## Contexto e Problema de Negócio
 
-Em catálogos com milhares de cursos, ajudar o usuário a descobrir conteúdos relevantes reduz o atrito de busca e aumenta a conversão. Além da recomendação para o aluno, gestores de catálogo precisam acompanhar métricas por categoria, nível de dificuldade, inscritos e receita estimada.
+Em catálogos com milhares de cursos, ajudar o usuário a descobrir conteúdos relevantes reduz o atrito de busca e melhora a descoberta. Ao mesmo tempo, gestores de catálogo precisam acompanhar distribuição por categoria, nível de dificuldade, inscritos e receita estimada para apoiar decisões de sortimento e precificação.
 
 ## Abordagem Técnica
 
-* **Análise Exploratória (`EDA on UdemyDataset.ipynb`):** Investigação de categorias, níveis, preços, número de inscritos, lucro estimado e extração de palavras-chave mais frequentes.
-* **Motor de Recomendação (`Course Recommendation System.ipynb`):**
-  * Limpeza de títulos com `neattext` (remoção de *stopwords* e caracteres especiais).
-  * Vetorização de texto com `CountVectorizer`.
-  * Cálculo da **Similaridade do Cosseno** (`cosine_similarity`) para retornar os **6 cursos mais próximos** ao título pesquisado (com busca por popularidade como *fallback* para termos parciais).
-* **Deploy e Dashboard (`app.py`, `dashboard.py`):** Aplicação web em **Flask** com página de recomendações e painel analítico interativo em **Chart.js** (`/dashboard`), mantida em **Português (`Projeto_PT/`)** e **Inglês (`Code Files/`)**.
+* **Análise Exploratória (`EDA on UdemyDataset.ipynb`):** investigação de categorias, níveis, preços, inscritos, receita/lucro estimado e termos mais frequentes no catálogo.
+* **Motor de Recomendação (`Course Recommendation System.ipynb`):** limpeza de títulos com `neattext` (remoção de *stopwords* e caracteres especiais), vetorização com `CountVectorizer` e cálculo de similaridade do cosseno para retornar os **6 cursos mais semelhantes** — com busca por popularidade como *fallback* para termos parciais.
+* **Aplicação Web e Dashboard (`app.py`, `dashboard.py`):** entrega em **Flask** com recomendação interativa e painel analítico em **Chart.js** (`/dashboard`), disponível em **Português (`Projeto_PT/`)** e **Inglês (`Code Files/`)**.
+
+## Resultados e Principais Achados
+
+* **Catálogo analisado (`udemy_course_data.csv`):** **3.683 cursos** distribuídos em **4 áreas principais** — *Web Development* (`1.200`), *Business Finance* (`1.199`), *Musical Instruments* (`681`) e *Graphic Design* (`603`).
+* **Perfil de dificuldade:** forte concentração em cursos *All Levels* (`1.932`) e *Beginner Level* (`1.271`), seguidos por *Intermediate Level* (`421`) e *Expert Level* (`58`).
+* **Experiência de entrega:** recomendação instantânea de até 6 títulos similares por busca + dashboard interativo com 7 visualizações gerenciais de catálogo e receita estimada.
+
+## Limitações e Próximos Passos
+
+Por focar em similaridade lexical no título, o modelo prioriza correspondência de termos em vez de sinais comportamentais (como avaliação média e volume de alunos). Uma evolução natural é ponderar a relevância com popularidade/avaliação e enriquecer o texto base.
 
 ## Tecnologias Utilizadas
 
@@ -30,6 +44,6 @@ Em catálogos com milhares de cursos, ajudar o usuário a descobrir conteúdos r
 [Scikit-Learn]{.tech-pill}
 [NeatText]{.tech-pill}
 [Pandas]{.tech-pill}
-[Flask]{.tech-pill}
 [Chart.js]{.tech-pill}
+[Flask]{.tech-pill}
 :::

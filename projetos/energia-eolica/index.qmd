@@ -1,35 +1,48 @@
 ---
 title: "Previsão de Geração de Energia Eólica"
-subtitle: "Séries temporais e regressão com XGBoost para estimar potência elétrica ativa e deploy em Flask."
+subtitle: "Séries temporais e XGBoost para estimar potência elétrica ativa em aerogeradores com deploy em Flask."
 date: "2026-12-01"
 image: cover.jpg
 categories: [Regressão, Séries Temporais, XGBoost, Flask]
 ---
 
-![](cover.jpg){.img-fluid .rounded-3 .mb-4}
+![](cover.jpg){.img-fluid .rounded-3 .mb-3}
 
-[Ver código no GitHub](https://github.com/JoaoCarvalhomcz/Previs-o-de-Energia-E-lica){.btn .btn-primary .mb-3 target="_blank"}
+```{=html}
+<div class="hero-actions" style="margin-bottom: 1.75rem;">
+  <a class="btn-purple" href="https://github.com/JoaoCarvalhomcz/Previs-o-de-Energia-E-lica" target="_blank">Repositório no GitHub</a>
+  <a class="btn-ghost" href="https://github.com/JoaoCarvalhomcz/Previs-o-de-Energia-E-lica/blob/main/XGB_energy.ipynb" target="_blank">📓 Notebook (XGBoost)</a>
+  <a class="btn-ghost" href="https://github.com/JoaoCarvalhomcz/Previs-o-de-Energia-E-lica/tree/main/app" target="_blank">🌐 App Flask</a>
+</div>
+```
 
 ## Contexto e Problema de Negócio
 
-A energia eólica é uma das fontes renováveis que mais cresce no mundo, mas sua principal limitação é a **intermitência do vento**. Para operadores do sistema elétrico, geradores e comercializadoras, prever a geração com acurácia é essencial para:
-
-* Equilibrar o despacho de outras usinas na rede elétrica;
-* Mitigar penalidades financeiras por desvios contratuais;
-* Planejar manutenções preventivas em janelas de baixo vento.
+A intermitência do vento gera incerteza direta no despacho elétrico e na receita de parques eólicos. Operadores do sistema, geradores e comercializadoras precisam estimar com antecedência a potência ativa gerada (`ActivePower`) para equilibrar a rede com outras fontes, reduzir penalidades contratuais por desvios de entrega e programar manutenções preventivas em janelas de baixo vento.
 
 ## Abordagem Técnica
 
-* **Base de dados (`Turbine_Data.csv`):** Telemetria de um aerogerador com mais de **118 mil registros temporais** coletados a cada 10 minutos.
-* **Engenharia de atributos:** Extração de features temporais e preparação do pipeline em notebook (`XGB_energy.ipynb`) e script executável (`empy.py`).
-* **Modelagem:** Treinamento de modelo **Extreme Gradient Boosting (`XGBoost Regressor`)** serializado (`model2.pkl`).
-* **Deploy:** Aplicação web interativa em **Flask** (`app/app.py`, `app/model.py`) para inferência em tempo real.
+* **Base de dados (`Turbine_Data.csv`):** Telemetria histórica de um aerogerador com mais de **118 mil registros temporais** coletados a cada 10 minutos, com remoção de colunas invariantes (`ControlBoxTemperature` e `WTG`).
+* **Modelagem em duas frentes (`XGB_energy.ipynb` e `empy.py`):**
+  * **Modelo 1 (*Short-Term Dispatch*):** `XGBoost Regressor` utilizando velocidade do vento (`WindSpeed`) para previsão operacional de curto prazo.
+  * **Modelo 2 (*Long-Term Seasonal Horizon*):** `XGBoost Regressor` treinado com atributos extraídos do *timestamp* (calendário) para cenários sem previsão anemométrica futura, serializado em `model2.pkl`.
+* **Aplicação Web (`app/app.py`, `app/model.py`):** Interface em **Flask** que disponibiliza a previsão de potência média estimada e pico máximo previsto em kW para usuários de operação e planejamento.
+
+## Resultados e Principais Achados
+
+* **Modelo 1 (com velocidade do vento):** atingiu **$R^2 = 0{,}9682$** (~97% da variância explicada), com **$\text{MAE} = 66{,}79\text{ kW}$** e **$\text{RMSE} = 94{,}61\text{ kW}$**.
+* **Modelo 2 (apenas calendário):** viabiliza simulações sazonais na aplicação web mesmo na ausência de dados meteorológicos futuros, servindo como base para planejamento de janelas operacionais.
+
+## Limitações e Próximos Passos
+
+O modelo em produção (`model2.pkl`) apoia-se em padrões de calendário e não incorpora previsões meteorológicas externas em tempo real, o que limita a precisão diante de frentes climáticas atípicas. A evolução natural é integrar APIs de previsão de vento (*weather forecasting*), aplicar validação cruzada temporal (`TimeSeriesSplit`) e monitorar desvios de geração (*drift*) ao longo das estações.
 
 ## Tecnologias Utilizadas
 
 ::: {.badge-row}
 [Python]{.tech-pill}
 [XGBoost]{.tech-pill}
+[Scikit-Learn]{.tech-pill}
 [Pandas]{.tech-pill}
 [NumPy]{.tech-pill}
 [Flask]{.tech-pill}

@@ -6,31 +6,41 @@ image: cover.jpg
 categories: [Regressão, Deep Learning, Keras, Flask]
 ---
 
-![](cover.jpg){.img-fluid .rounded-3 .mb-4}
+![](cover.jpg){.img-fluid .rounded-3 .mb-3}
 
-[Ver código no GitHub](https://github.com/JoaoCarvalhomcz/Previsao-de-Preco-de-Diamantes){.btn .btn-primary .mb-3 target="_blank"}
+```{=html}
+<div class="hero-actions" style="margin-bottom: 1.75rem;">
+  <a class="btn-purple" href="https://github.com/JoaoCarvalhomcz/Previsao-de-Preco-de-Diamantes" target="_blank">Repositório no GitHub</a>
+  <a class="btn-ghost" href="https://github.com/JoaoCarvalhomcz/Previsao-de-Preco-de-Diamantes/blob/main/Projeto_PT/Modelo_ML/Previsao_Preco_Diamantes.ipynb" target="_blank">📓 Notebook (PT-BR)</a>
+  <a class="btn-ghost" href="https://github.com/JoaoCarvalhomcz/Previsao-de-Preco-de-Diamantes/tree/main/Projeto_PT/app" target="_blank">🌐 App Flask</a>
+</div>
+```
 
 ## Contexto e Problema de Negócio
 
-A precificação de diamantes depende de múltiplas variáveis físicas e gemológicas que interagem de maneira não linear — incluindo quilate (*carat*), corte, cor, claridade, dimensões físicas, simetria, polimento e certificações laboratoriais. Um modelo automatizado permite padronizar avaliações e apoiar decisões comerciais com agilidade.
+No comércio de joias e atacado de diamantes, a formação de preço depende de dezenas de características técnicas que interagem de forma não linear — como quilate (*carat*), corte, cor, claridade, proporções físicas, fluorescência e certificações laboratoriais. Avaliações manuais em grandes catálogos geram lentidão e inconsistência; um modelo preditivo automatizado padroniza a precificação e apoia decisões comerciais com rapidez.
 
 ## Abordagem Técnica
 
-* **Base de dados (`diamonds.csv`):** Mais de **210 mil registros** após tratamento de nulos e remoção de dimensões zeradas (**210.513 linhas** e **24 atributos**).
-* **Pré-processamento:** Codificação de variáveis categóricas com `LabelEncoder` (artefatos salvos em `.joblib`), seleção estatística de atributos (`f_regression`) e divisão `80%` treino (`168.410`) / `20%` teste (`42.103`).
-* **Modelos avaliados:**
-  * **Regressão Linear Múltipla (`LinearRegression`)** como baseline.
-  * **Rede Neural Artificial (`Sequential` em TensorFlow/Keras)** treinada por 50 épocas (`tf_m_1.0.0.h5`).
-* **Deploy:** Aplicação web em **Flask** (`app/main.py` e `app/model/model.py`) disponível em **Português (`Projeto_PT/`)** e **Inglês (`Project Code/`)**.
+* **Base de dados e limpeza (`diamonds.csv`):** Tratamento de valores nulos e remoção de registros com dimensões físicas zeradas, resultando em **210.513 registros** e **24 atributos** divididos em `80%` treino (`168.410`) e `20%` teste (`42.103`).
+* **Pré-processamento e análise de atributos (`Previsao_Preco_Diamantes.ipynb`):** Codificação das variáveis categóricas com `LabelEncoder` (artefatos salvos em `*.joblib`) e avaliação de relevância estatística via `f_regression` (`SelectKBest`).
+* **Modelagem comparativa:**
+  * **Baseline Linear:** Regressão Linear Múltipla (`LinearRegression` do Scikit-Learn).
+  * **Deep Learning:** Rede Neural Artificial (`Sequential` em TensorFlow/Keras) treinada por 50 épocas e salva em `tf_m_1.0.0.h5`.
+* **Aplicação Web (`app/main.py`, `app/model/model.py`):** Interface em **Flask** que carrega o modelo `.h5` e os codificadores `.joblib` para inferência em tempo real, mantida em **Português (`Projeto_PT/`)** e **Inglês (`Project Code/`)**.
 
-## Resultados
+## Resultados e Principais Achados
 
-| Modelo | Biblioteca | R² (Conjunto de Teste) |
-| :--- | :--- | :---: |
-| Regressão Linear Múltipla | Scikit-Learn | **64,34%** |
-| Rede Neural Artificial (RNA) | TensorFlow / Keras | **74,19%** |
+| Modelo | Biblioteca | R² (Teste) | Observação |
+| :--- | :--- | :---: | :--- |
+| **Regressão Linear Múltipla** | Scikit-Learn | **64,34%** | Baseline linear ($\text{MAE} = 4.020{,}10$) |
+| **Rede Neural Artificial (RNA)** | TensorFlow / Keras | **74,19%** | Ganho de **+9,85 p.p.** sobre o baseline linear |
 
-A Rede Neural capturou relações não lineares entre os atributos gemológicos, elevando o poder explicativo ($R^2$) em quase 10 pontos percentuais sobre o baseline linear.
+* Na seleção estatística (`f_regression`), o peso em quilates (`carat_weight`) e as dimensões físicas (`meas_length`, `meas_width`, `meas_depth`) destacaram-se como os principais direcionadores do preço de venda.
+
+## Limitações e Próximos Passos
+
+O uso de `LabelEncoder` em variáveis categóricas nominais introduz ordenação numérica artificial para a rede neural e para a regressão linear, e a distribuição de preços de diamantes possui forte assimetria à direita (cauda longa de peças de altíssimo valor). Como evolução natural, vale aplicar transformação logarítmica no alvo (`log(price)`), substituir a codificação por `One-Hot` ou *embeddings*, e comparar o desempenho com modelos baseados em árvores (*LightGBM* / *CatBoost*).
 
 ## Tecnologias Utilizadas
 
@@ -39,5 +49,6 @@ A Rede Neural capturou relações não lineares entre os atributos gemológicos,
 [TensorFlow / Keras]{.tech-pill}
 [Scikit-Learn]{.tech-pill}
 [Pandas]{.tech-pill}
+[NumPy]{.tech-pill}
 [Flask]{.tech-pill}
 :::
