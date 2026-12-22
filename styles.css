@@ -1020,3 +1020,273 @@ a:hover {
     translate: 0 0 !important;
   }
 }
+
+
+/* =====================================================================
+ * v3 — Floating Glass Pill Navbar ("balão") + Logo Tiles Marquee
+ * ===================================================================== */
+
+/* ---------- Floating glass pill navbar ---------- */
+#quarto-header {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 12px 14px 0 14px;
+  pointer-events: none;
+}
+
+#quarto-header .navbar {
+  pointer-events: auto;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0.38rem 0.9rem !important;
+  border-radius: 999px;
+  background: rgba(13, 11, 21, 0.58) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(150%);
+  backdrop-filter: blur(18px) saturate(150%);
+  border: 1px solid rgba(168, 85, 247, 0.22) !important;
+  box-shadow:
+    0 12px 40px rgba(0, 0, 0, 0.5),
+    0 0 0 1px rgba(0, 0, 0, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+  animation: navDrop 0.75s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+#quarto-header .navbar.nav-solid {
+  background: rgba(9, 8, 15, 0.9) !important;
+  border-color: rgba(168, 85, 247, 0.38) !important;
+  box-shadow:
+    0 14px 44px rgba(0, 0, 0, 0.6),
+    0 0 26px rgba(147, 51, 234, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.07);
+}
+
+@keyframes navDrop {
+  0% {
+    opacity: 0;
+    transform: translateY(-18px) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Brand with live pulsing dot */
+#quarto-header .navbar-brand {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 0.6rem;
+  background: none !important;
+  -webkit-text-fill-color: initial !important;
+  margin-right: 0.75rem;
+}
+
+#quarto-header .navbar-brand::before {
+  content: "";
+  flex: 0 0 auto;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #c084fc;
+  box-shadow: 0 0 0 4px rgba(168, 85, 247, 0.18), 0 0 16px rgba(192, 132, 252, 0.9);
+  animation: brandPulse 2.2s ease-in-out infinite;
+}
+
+@keyframes brandPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 3px rgba(168, 85, 247, 0.16), 0 0 12px rgba(192, 132, 252, 0.7);
+  }
+  50% {
+    box-shadow: 0 0 0 7px rgba(168, 85, 247, 0.06), 0 0 22px rgba(192, 132, 252, 1);
+  }
+}
+
+#quarto-header .navbar-title {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  background: linear-gradient(90deg, #ffffff 0%, #c084fc 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Nav links: pill hover + glowing active underline */
+#quarto-header .navbar-nav .nav-link {
+  position: relative;
+  border-radius: 999px;
+  padding: 0.42rem 0.9rem !important;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #cfd2da !important;
+  transition: color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+}
+
+#quarto-header .navbar-nav .nav-link:hover {
+  color: #ffffff !important;
+  background-color: rgba(168, 85, 247, 0.12);
+  transform: translateY(-1px);
+}
+
+#quarto-header .navbar-nav .nav-link.active {
+  color: #e9d5ff !important;
+}
+
+#quarto-header .navbar-nav .nav-link.active::after {
+  content: "";
+  position: absolute;
+  left: 24%;
+  right: 24%;
+  bottom: 3px;
+  height: 2px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, #a855f7, #e9d5ff);
+  box-shadow: 0 0 10px rgba(168, 85, 247, 0.9);
+}
+
+/* Icon links on the right side of the pill */
+#quarto-header .navbar-nav .nav-link .bi {
+  font-size: 1.02rem;
+}
+
+#quarto-header #quarto-search .aa-DetachedSearchButton,
+#quarto-header .quarto-navbar-tools a {
+  border-radius: 999px;
+}
+
+/* Mobile: expanded menu needs a rounded card, not a pill */
+@media (max-width: 991.98px) {
+  #quarto-header .navbar {
+    border-radius: 20px;
+  }
+  #quarto-header .navbar-nav .nav-link.active::after {
+    left: 0.9rem;
+    right: auto;
+    width: 26px;
+  }
+}
+
+/* ---------- Logo tiles marquee ---------- */
+.stack-marquee {
+  gap: 0.85rem;
+  padding: 1rem 0 1.6rem 0;
+}
+
+.stack-track {
+  gap: 0 !important;
+}
+
+.stack-track--a {
+  animation: stackScroll 38s linear infinite;
+}
+
+.stack-track--b {
+  animation: stackScroll 46s linear infinite reverse;
+}
+
+.tool-tile {
+  flex: 0 0 auto;
+  width: 118px;
+  height: 92px;
+  margin-right: 0.8rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  border-radius: 14px;
+  background:
+    radial-gradient(circle at 50% 34%, rgba(255, 255, 255, 0.07), transparent 58%),
+    linear-gradient(150deg, rgba(24, 19, 40, 0.96), rgba(12, 10, 20, 0.96));
+  border: 1px solid rgba(168, 85, 247, 0.24);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+.tool-tile img {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.45));
+  transition: transform 0.22s ease;
+}
+
+.tool-tile span {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: #d8c8f5;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+.tool-tile:hover {
+  transform: translateY(-4px);
+  border-color: rgba(192, 132, 252, 0.7);
+  box-shadow:
+    0 10px 26px rgba(0, 0, 0, 0.5),
+    0 0 22px rgba(168, 85, 247, 0.32),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.tool-tile:hover img {
+  transform: scale(1.12);
+}
+
+/* ---------- Skill chips with logos ---------- */
+.tech-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.34rem 0.75rem 0.34rem 0.5rem;
+  border-radius: 10px;
+}
+
+.tech-pill img {
+  width: 17px;
+  height: 17px;
+  object-fit: contain;
+  flex: 0 0 auto;
+}
+
+.skill-box-head {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.9rem;
+}
+
+.skill-box-head h3 {
+  margin: 0 !important;
+}
+
+.skill-tag {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: #c084fc;
+  background: rgba(147, 51, 234, 0.14);
+  border: 1px solid rgba(168, 85, 247, 0.35);
+  border-radius: 6px;
+  padding: 0.12rem 0.42rem;
+}
+
+@media (max-width: 640px) {
+  .tool-tile {
+    width: 98px;
+    height: 80px;
+  }
+  .tool-tile img {
+    width: 28px;
+    height: 28px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #quarto-header .navbar,
+  #quarto-header .navbar-brand::before {
+    animation: none !important;
+  }
+}

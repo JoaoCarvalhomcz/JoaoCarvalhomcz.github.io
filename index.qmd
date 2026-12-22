@@ -88,115 +88,96 @@ listing:
 ## Competências Técnicas {.section-heading}
 
 ```{=html}
-<div class="stack-marquee" aria-label="Principais tecnologias">
+<div class="stack-marquee" aria-label="Ferramentas e tecnologias">
   <div class="stack-track stack-track--a">
-    <span class="marquee-pill">Python</span>
-    <span class="marquee-pill">SQL</span>
-    <span class="marquee-pill">PostgreSQL</span>
-    <span class="marquee-pill">Pandas</span>
-    <span class="marquee-pill">NumPy</span>
-    <span class="marquee-pill">Scikit-learn</span>
-    <span class="marquee-pill">XGBoost</span>
-    <span class="marquee-pill">TensorFlow</span>
-    <span class="marquee-pill">Keras</span>
-    <span class="marquee-pill">Power BI</span>
-    <span class="marquee-pill">Looker Studio</span>
-    <span class="marquee-pill">Git &amp; GitHub</span>
-    <span class="marquee-pill">Python</span>
-    <span class="marquee-pill">SQL</span>
-    <span class="marquee-pill">PostgreSQL</span>
-    <span class="marquee-pill">Pandas</span>
-    <span class="marquee-pill">NumPy</span>
-    <span class="marquee-pill">Scikit-learn</span>
-    <span class="marquee-pill">XGBoost</span>
-    <span class="marquee-pill">TensorFlow</span>
-    <span class="marquee-pill">Keras</span>
-    <span class="marquee-pill">Power BI</span>
-    <span class="marquee-pill">Looker Studio</span>
-    <span class="marquee-pill">Git &amp; GitHub</span>
+    <div class="tool-tile"><img src="assets/icons/python.svg" alt="" loading="lazy"><span>Python</span></div>
+    <div class="tool-tile"><img src="assets/icons/sql.svg" alt="" loading="lazy"><span>SQL</span></div>
+    <div class="tool-tile"><img src="assets/icons/postgresql.svg" alt="" loading="lazy"><span>PostgreSQL</span></div>
+    <div class="tool-tile"><img src="assets/icons/pandas.svg" alt="" loading="lazy"><span>pandas</span></div>
+    <div class="tool-tile"><img src="assets/icons/numpy.svg" alt="" loading="lazy"><span>NumPy</span></div>
+    <div class="tool-tile"><img src="assets/icons/scikitlearn.svg" alt="" loading="lazy"><span>scikit-learn</span></div>
+    <div class="tool-tile"><img src="assets/icons/xgboost.svg" alt="" loading="lazy"><span>XGBoost</span></div>
+    <div class="tool-tile"><img src="assets/icons/tensorflow.svg" alt="" loading="lazy"><span>TensorFlow</span></div>
+    <div class="tool-tile"><img src="assets/icons/keras.svg" alt="" loading="lazy"><span>Keras</span></div>
+    <div class="tool-tile"><img src="assets/icons/powerbi.svg" alt="" loading="lazy"><span>Power BI</span></div>
+    <div class="tool-tile"><img src="assets/icons/looker.svg" alt="" loading="lazy"><span>Looker Studio</span></div>
+    <div class="tool-tile"><img src="assets/icons/git.svg" alt="" loading="lazy"><span>Git</span></div>
+    <div class="tool-tile"><img src="assets/icons/github.svg" alt="" loading="lazy"><span>GitHub</span></div>
+    <div class="tool-tile"><img src="assets/icons/jupyter.svg" alt="" loading="lazy"><span>Jupyter</span></div>
   </div>
   <div class="stack-track stack-track--b">
-    <span class="marquee-pill">Flask</span>
-    <span class="marquee-pill">Streamlit / Dash</span>
-    <span class="marquee-pill">Plotly</span>
-    <span class="marquee-pill">Seaborn</span>
-    <span class="marquee-pill">Matplotlib</span>
-    <span class="marquee-pill">Tableau</span>
-    <span class="marquee-pill">BigQuery</span>
-    <span class="marquee-pill">Apache Spark</span>
-    <span class="marquee-pill">MLflow</span>
-    <span class="marquee-pill">Airflow</span>
-    <span class="marquee-pill">n8n</span>
-    <span class="marquee-pill">APIs &amp; Scraping</span>
-    <span class="marquee-pill">Flask</span>
-    <span class="marquee-pill">Streamlit / Dash</span>
-    <span class="marquee-pill">Plotly</span>
-    <span class="marquee-pill">Seaborn</span>
-    <span class="marquee-pill">Matplotlib</span>
-    <span class="marquee-pill">Tableau</span>
-    <span class="marquee-pill">BigQuery</span>
-    <span class="marquee-pill">Apache Spark</span>
-    <span class="marquee-pill">MLflow</span>
-    <span class="marquee-pill">Airflow</span>
-    <span class="marquee-pill">n8n</span>
-    <span class="marquee-pill">APIs &amp; Scraping</span>
+    <div class="tool-tile"><img src="assets/icons/flask.svg" alt="" loading="lazy"><span>Flask</span></div>
+    <div class="tool-tile"><img src="assets/icons/streamlit.svg" alt="" loading="lazy"><span>Streamlit</span></div>
+    <div class="tool-tile"><img src="assets/icons/plotly.svg" alt="" loading="lazy"><span>Plotly</span></div>
+    <div class="tool-tile"><img src="assets/icons/seaborn.svg" alt="" loading="lazy"><span>Seaborn</span></div>
+    <div class="tool-tile"><img src="assets/icons/matplotlib.svg" alt="" loading="lazy"><span>Matplotlib</span></div>
+    <div class="tool-tile"><img src="assets/icons/tableau.svg" alt="" loading="lazy"><span>Tableau</span></div>
+    <div class="tool-tile"><img src="assets/icons/bigquery.svg" alt="" loading="lazy"><span>BigQuery</span></div>
+    <div class="tool-tile"><img src="assets/icons/spark.svg" alt="" loading="lazy"><span>Spark</span></div>
+    <div class="tool-tile"><img src="assets/icons/mlflow.svg" alt="" loading="lazy"><span>MLflow</span></div>
+    <div class="tool-tile"><img src="assets/icons/airflow.svg" alt="" loading="lazy"><span>Airflow</span></div>
+    <div class="tool-tile"><img src="assets/icons/n8n.svg" alt="" loading="lazy"><span>n8n</span></div>
+    <div class="tool-tile"><img src="assets/icons/mysql.svg" alt="" loading="lazy"><span>MySQL</span></div>
+    <div class="tool-tile"><img src="assets/icons/r.svg" alt="" loading="lazy"><span>R</span></div>
+    <div class="tool-tile"><img src="assets/icons/colab.svg" alt="" loading="lazy"><span>Colab</span></div>
+    <div class="tool-tile"><img src="assets/icons/api.svg" alt="" loading="lazy"><span>APIs</span></div>
   </div>
 </div>
 
 <div class="skills-grid">
   <div class="skill-box">
-    <h3>Principais Competências</h3>
+    <div class="skill-box-head"><span class="skill-tag">CORE</span><h3>Principais Competências</h3></div>
     <div class="pill-list">
-      <span class="tech-pill">Python</span>
-      <span class="tech-pill">SQL</span>
-      <span class="tech-pill">Pandas</span>
-      <span class="tech-pill">NumPy</span>
-      <span class="tech-pill">Scikit-learn</span>
-      <span class="tech-pill">Power BI</span>
-      <span class="tech-pill">Looker Studio</span>
-      <span class="tech-pill">Git / GitHub</span>
+      <span class="tech-pill"><img src="assets/icons/python.svg" alt="">Python</span>
+      <span class="tech-pill"><img src="assets/icons/sql.svg" alt="">SQL</span>
+      <span class="tech-pill"><img src="assets/icons/pandas.svg" alt="">pandas</span>
+      <span class="tech-pill"><img src="assets/icons/numpy.svg" alt="">NumPy</span>
+      <span class="tech-pill"><img src="assets/icons/scikitlearn.svg" alt="">scikit-learn</span>
+      <span class="tech-pill"><img src="assets/icons/powerbi.svg" alt="">Power BI</span>
+      <span class="tech-pill"><img src="assets/icons/looker.svg" alt="">Looker Studio</span>
+      <span class="tech-pill"><img src="assets/icons/git.svg" alt="">Git / GitHub</span>
     </div>
   </div>
 
   <div class="skill-box">
-    <h3>Análise, Dados &amp; Visualização</h3>
+    <div class="skill-box-head"><span class="skill-tag">DATA</span><h3>Análise, Dados &amp; Visualização</h3></div>
     <div class="pill-list">
-      <span class="tech-pill">R</span>
-      <span class="tech-pill">Tableau</span>
-      <span class="tech-pill">PostgreSQL</span>
-      <span class="tech-pill">MySQL</span>
-      <span class="tech-pill">SciPy</span>
-      <span class="tech-pill">Matplotlib</span>
-      <span class="tech-pill">Seaborn</span>
-      <span class="tech-pill">Plotly</span>
-      <span class="tech-pill">Dash / Streamlit</span>
-      <span class="tech-pill">APIs &amp; Web Scraping</span>
+      <span class="tech-pill"><img src="assets/icons/r.svg" alt="">R</span>
+      <span class="tech-pill"><img src="assets/icons/tableau.svg" alt="">Tableau</span>
+      <span class="tech-pill"><img src="assets/icons/postgresql.svg" alt="">PostgreSQL</span>
+      <span class="tech-pill"><img src="assets/icons/mysql.svg" alt="">MySQL</span>
+      <span class="tech-pill"><img src="assets/icons/scipy.svg" alt="">SciPy</span>
+      <span class="tech-pill"><img src="assets/icons/matplotlib.svg" alt="">Matplotlib</span>
+      <span class="tech-pill"><img src="assets/icons/seaborn.svg" alt="">Seaborn</span>
+      <span class="tech-pill"><img src="assets/icons/plotly.svg" alt="">Plotly</span>
+      <span class="tech-pill"><img src="assets/icons/streamlit.svg" alt="">Dash / Streamlit</span>
+      <span class="tech-pill"><img src="assets/icons/api.svg" alt="">APIs &amp; Web Scraping</span>
     </div>
   </div>
 
   <div class="skill-box">
-    <h3>Deep Learning &amp; Engenharia</h3>
+    <div class="skill-box-head"><span class="skill-tag">ML</span><h3>Deep Learning &amp; Engenharia</h3></div>
     <div class="pill-list">
-      <span class="tech-pill">XGBoost</span>
-      <span class="tech-pill">TensorFlow</span>
-      <span class="tech-pill">Keras</span>
-      <span class="tech-pill">Spark</span>
-      <span class="tech-pill">BigQuery</span>
-      <span class="tech-pill">MLflow</span>
-      <span class="tech-pill">Airflow</span>
-      <span class="tech-pill">Flask</span>
+      <span class="tech-pill"><img src="assets/icons/xgboost.svg" alt="">XGBoost</span>
+      <span class="tech-pill"><img src="assets/icons/tensorflow.svg" alt="">TensorFlow</span>
+      <span class="tech-pill"><img src="assets/icons/keras.svg" alt="">Keras</span>
+      <span class="tech-pill"><img src="assets/icons/spark.svg" alt="">Spark</span>
+      <span class="tech-pill"><img src="assets/icons/bigquery.svg" alt="">BigQuery</span>
+      <span class="tech-pill"><img src="assets/icons/mlflow.svg" alt="">MLflow</span>
+      <span class="tech-pill"><img src="assets/icons/airflow.svg" alt="">Airflow</span>
+      <span class="tech-pill"><img src="assets/icons/flask.svg" alt="">Flask</span>
     </div>
   </div>
 
   <div class="skill-box">
-    <h3>Ferramentas &amp; Automação</h3>
+    <div class="skill-box-head"><span class="skill-tag">OPS</span><h3>Ferramentas &amp; Automação</h3></div>
     <div class="pill-list">
-      <span class="tech-pill">Jupyter Notebook / Lab</span>
-      <span class="tech-pill">Google Colab</span>
-      <span class="tech-pill">pytest</span>
-      <span class="tech-pill">logging</span>
-      <span class="tech-pill">conda / venv</span>
-      <span class="tech-pill">n8n</span>
+      <span class="tech-pill"><img src="assets/icons/jupyter.svg" alt="">Jupyter Notebook / Lab</span>
+      <span class="tech-pill"><img src="assets/icons/colab.svg" alt="">Google Colab</span>
+      <span class="tech-pill"><img src="assets/icons/pytest.svg" alt="">pytest</span>
+      <span class="tech-pill"><img src="assets/icons/python.svg" alt="">logging</span>
+      <span class="tech-pill"><img src="assets/icons/anaconda.svg" alt="">conda / venv</span>
+      <span class="tech-pill"><img src="assets/icons/n8n.svg" alt="">n8n</span>
     </div>
   </div>
 </div>

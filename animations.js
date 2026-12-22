@@ -300,7 +300,32 @@
     });
   }
 
+  /* ----------------------------------------------------------
+   * 9. Seamless Marquee Duplication + Solid Navbar on Scroll
+   * ---------------------------------------------------------- */
+  function initMarquee() {
+    document.querySelectorAll('.stack-track').forEach((track) => {
+      if (track.dataset.cloned) return;
+      Array.from(track.children).forEach((child) => {
+        const clone = child.cloneNode(true);
+        clone.setAttribute('aria-hidden', 'true');
+        track.appendChild(clone);
+      });
+      track.dataset.cloned = 'true';
+    });
+  }
+
+  function initNavbarState() {
+    const nav = document.querySelector('#quarto-header .navbar');
+    if (!nav) return;
+    const update = () => nav.classList.toggle('nav-solid', window.scrollY > 24);
+    window.addEventListener('scroll', update, { passive: true });
+    update();
+  }
+
   function init() {
+    initMarquee();
+    initNavbarState();
     initScrollProgress();
     initAmbientAtmosphere();
     initTypewriter();

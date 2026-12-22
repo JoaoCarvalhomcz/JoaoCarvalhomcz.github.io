@@ -20,9 +20,9 @@ website:
         href: index.qmd
       - text: "Projetos"
         href: projetos.qmd
-      - text: "Sobre & Experiência"
+      - text: "Sobre"
         href: sobre.qmd
-      - text: "Currículo (PT/EN)"
+      - text: "Currículo"
         href: curriculo.qmd
     right:
       - icon: github
