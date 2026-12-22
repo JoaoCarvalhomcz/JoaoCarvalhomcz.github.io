@@ -1,38 +1,57 @@
 ---
-pagetitle: "João Carvalho | Ciência de Dados & Machine Learning"
+pagetitle: "João Carvalho · Data Science & Machine Learning"
 page-layout: full
 toc: false
 listing:
   id: featured-projects
   contents: "projetos/*/index.qmd"
   type: grid
-  grid-columns: 3
+  grid-columns: 2
   sort: "date desc"
   max-items: 6
   fields: [image, title, subtitle, categories, date]
 ---
 
 ```{=html}
-<section class="hero-card">
-  <div class="hero-photo-wrap">
-    <img src="assets/profile.jpg" alt="Foto de João Carvalho" class="hero-photo">
+<!-- ==================== HERO BENTO ==================== -->
+<section class="hero-card interactive-surface">
+  <div class="hero-avatar-col">
+    <div class="hero-orbit-wrap">
+      <div class="hero-orbit-ring" aria-hidden="true"></div>
+      <div class="hero-photo-wrap">
+        <img src="assets/profile.jpg" alt="Foto de João Carvalho" class="hero-photo">
+      </div>
+      <span class="orbit-badge orbit-badge--1"><img src="assets/icons/python.svg" alt="">Python</span>
+      <span class="orbit-badge orbit-badge--2"><img src="assets/icons/sql.svg" alt="">SQL</span>
+      <span class="orbit-badge orbit-badge--3"><img src="assets/icons/xgboost.svg" alt="">ML</span>
+    </div>
   </div>
-  <div>
+
+  <div class="hero-content-col">
     <div class="hero-top-pills">
-      <div class="status-pill"><span class="status-dot" aria-hidden="true"></span> Disponível · Presencial (Maceió - AL), Híbrido ou Remoto</div>
+      <div class="status-pill">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>DISPONÍVEL · PRESENCIAL (MACEIÓ-AL), HÍBRIDO OU REMOTO</span>
+      </div>
       <div class="clock-pill" aria-label="Horário local em Maceió">
         <span class="clock-ping" aria-hidden="true"></span>
-        <span>Maceió, AL · <strong id="maceio-clock">--:--:--</strong></span>
+        <span>MACEIÓ, BR · <strong id="maceio-clock">--:--:--</strong></span>
       </div>
     </div>
+
     <h1 class="hero-title">João Carvalho</h1>
+
     <div class="hero-subtitle">
-      <span class="hero-subtitle-prefix">Dados ·</span>
-      <span class="typewriter-text" id="hero-typewriter" data-words="Ciência de Dados|Análise de Dados|Machine Learning|SQL &amp; Python">Ciência de Dados</span><span class="typewriter-cursor" aria-hidden="true"></span>
+      <span class="hero-prompt">&gt;_</span>
+      <span class="hero-subtitle-prefix">dados.pipeline(</span>
+      <span class="typewriter-text" id="hero-typewriter" data-words="&quot;Ciência de Dados&quot;|&quot;Machine Learning&quot;|&quot;Análise de Dados&quot;|&quot;SQL &amp; Python&quot;|&quot;Deploy em Produção&quot;">"Ciência de Dados"</span><span class="typewriter-cursor" aria-hidden="true"></span>
+      <span class="hero-subtitle-prefix">)</span>
     </div>
+
     <p class="hero-bio">
-      Estudante de <strong>Engenharia de Software</strong> (UNIASSELVI) e <strong>Ciência de Dados</strong> (EBAC &amp; Udemy), com experiência prática em organização, tratamento e análise de dados no setor público (SEMGE — Maceió/AL). Desenvolvo soluções ponta a ponta com Python, SQL, BI, Machine Learning e deploy de aplicações web.
+      Estudante de <strong>Engenharia de Software</strong> (UNIASSELVI) e <strong>Ciência de Dados</strong> (EBAC &amp; Udemy), com 2 anos de experiência prática em dados no setor público (<strong>SEMGE — Maceió/AL</strong>). Construo soluções de ponta a ponta: auditoria SQL, modelagem preditiva sem <em>data leakage</em>, dashboards executivos e deploy web.
     </p>
+
     <div class="hero-metrics" aria-label="Destaques profissionais">
       <div class="metric-item">
         <span class="metric-value" data-count="4" data-suffix="+">4+</span>
@@ -43,23 +62,24 @@ listing:
         <span class="metric-label">Experiência em Dados</span>
       </div>
       <div class="metric-item">
-        <span class="metric-value" data-count="2" data-suffix=" Idiomas">2 Idiomas</span>
-        <span class="metric-label">Inglês B2 · Alemão</span>
+        <span class="metric-value" data-count="30" data-suffix="+">30+</span>
+        <span class="metric-label">Ferramentas na Stack</span>
       </div>
       <div class="metric-item">
-        <span class="metric-value">Deploy</span>
-        <span class="metric-label">Apps em Produção</span>
+        <span class="metric-value">B2</span>
+        <span class="metric-label">Inglês · Alemão Inic.</span>
       </div>
     </div>
+
     <div class="hero-meta">
       <span>📍 Maceió - AL</span>
       <span>📧 <a href="mailto:joaovmcarvalh0mcz@gmail.com">joaovmcarvalh0mcz@gmail.com</a></span>
       <span>📱 <a href="https://wa.me/5582991176049" target="_blank">(82) 9 9117-6049</a></span>
-      <span>🌐 Inglês B2 · Alemão (Iniciante)</span>
     </div>
+
     <div class="hero-actions">
-      <a class="btn-purple magnetic" href="https://www.linkedin.com/in/jo%C3%A3o-carvalho-953709232/" target="_blank">LinkedIn</a>
-      <a class="btn-purple magnetic" href="https://github.com/JoaoCarvalhomcz" target="_blank">GitHub</a>
+      <a class="btn-purple magnetic" href="https://www.linkedin.com/in/jo%C3%A3o-carvalho-953709232/" target="_blank">LinkedIn ↗</a>
+      <a class="btn-purple magnetic" href="https://github.com/JoaoCarvalhomcz" target="_blank">GitHub ↗</a>
       <a class="btn-ghost magnetic" href="assets/CV_Joao_Carvalho_PT.pdf" target="_blank">📄 Baixar CV (PT-BR)</a>
       <a class="btn-ghost magnetic" href="curriculo.html">🌎 Resume (PT / EN)</a>
       <a class="btn-ghost magnetic" href="https://drive.google.com/drive/folders/1sLCxk2Ohz9tqu3aDtisws3luQFr7nc0k?usp=sharing" target="_blank">🤖 Certificados de Inteligência Artificial</a>
@@ -68,135 +88,326 @@ listing:
     </div>
   </div>
 </section>
-```
 
-```{=html}
-<div class="section-eyebrow">$ ls projetos/ --destaque</div>
+<!-- ==================== PROJETOS HEADER ==================== -->
+<div class="section-head-row">
+  <div>
+    <div class="section-eyebrow">● PROJECT INDEX · $ ls projetos/ --production</div>
+    <h2 class="section-heading-clean">Projetos em Destaque</h2>
+  </div>
+  <a href="projetos.html" class="section-link-pill magnetic">VER TODOS OS CASES <span>→</span></a>
+</div>
 ```
-
-## Projetos em Destaque {.section-heading}
 
 ::: {#featured-projects}
 :::
 
-[Ver catálogo completo de projetos →](projetos.qmd){.btn .btn-outline-primary .mt-2 .magnetic}
-
 ```{=html}
-<div class="section-eyebrow">$ cat stack.yml</div>
-```
-
-## Competências Técnicas {.section-heading}
-
-```{=html}
-<div class="stack-marquee" aria-label="Ferramentas e tecnologias">
-  <div class="stack-track stack-track--a">
-    <div class="tool-tile"><img src="assets/icons/python.svg" alt="" loading="lazy"><span>Python</span></div>
-    <div class="tool-tile"><img src="assets/icons/sql.svg" alt="" loading="lazy"><span>SQL</span></div>
-    <div class="tool-tile"><img src="assets/icons/postgresql.svg" alt="" loading="lazy"><span>PostgreSQL</span></div>
-    <div class="tool-tile"><img src="assets/icons/pandas.svg" alt="" loading="lazy"><span>pandas</span></div>
-    <div class="tool-tile"><img src="assets/icons/numpy.svg" alt="" loading="lazy"><span>NumPy</span></div>
-    <div class="tool-tile"><img src="assets/icons/scikitlearn.svg" alt="" loading="lazy"><span>scikit-learn</span></div>
-    <div class="tool-tile"><img src="assets/icons/xgboost.svg" alt="" loading="lazy"><span>XGBoost</span></div>
-    <div class="tool-tile"><img src="assets/icons/tensorflow.svg" alt="" loading="lazy"><span>TensorFlow</span></div>
-    <div class="tool-tile"><img src="assets/icons/keras.svg" alt="" loading="lazy"><span>Keras</span></div>
-    <div class="tool-tile"><img src="assets/icons/powerbi.svg" alt="" loading="lazy"><span>Power BI</span></div>
-    <div class="tool-tile"><img src="assets/icons/looker.svg" alt="" loading="lazy"><span>Looker Studio</span></div>
-    <div class="tool-tile"><img src="assets/icons/git.svg" alt="" loading="lazy"><span>Git</span></div>
-    <div class="tool-tile"><img src="assets/icons/github.svg" alt="" loading="lazy"><span>GitHub</span></div>
-    <div class="tool-tile"><img src="assets/icons/jupyter.svg" alt="" loading="lazy"><span>Jupyter</span></div>
+<!-- ==================== 3D TECH SYSTEM + MARQUEE ==================== -->
+<div class="section-head-row" style="margin-top: 3.4rem;">
+  <div>
+    <div class="section-eyebrow">● TECH SYSTEM · ARQUITETURA EM CAMADAS</div>
+    <h2 class="section-heading-clean">Ecossistema Técnico &amp; Ferramentas</h2>
   </div>
-  <div class="stack-track stack-track--b">
-    <div class="tool-tile"><img src="assets/icons/flask.svg" alt="" loading="lazy"><span>Flask</span></div>
-    <div class="tool-tile"><img src="assets/icons/streamlit.svg" alt="" loading="lazy"><span>Streamlit</span></div>
-    <div class="tool-tile"><img src="assets/icons/plotly.svg" alt="" loading="lazy"><span>Plotly</span></div>
-    <div class="tool-tile"><img src="assets/icons/seaborn.svg" alt="" loading="lazy"><span>Seaborn</span></div>
-    <div class="tool-tile"><img src="assets/icons/matplotlib.svg" alt="" loading="lazy"><span>Matplotlib</span></div>
-    <div class="tool-tile"><img src="assets/icons/tableau.svg" alt="" loading="lazy"><span>Tableau</span></div>
-    <div class="tool-tile"><img src="assets/icons/bigquery.svg" alt="" loading="lazy"><span>BigQuery</span></div>
-    <div class="tool-tile"><img src="assets/icons/spark.svg" alt="" loading="lazy"><span>Spark</span></div>
-    <div class="tool-tile"><img src="assets/icons/mlflow.svg" alt="" loading="lazy"><span>MLflow</span></div>
-    <div class="tool-tile"><img src="assets/icons/airflow.svg" alt="" loading="lazy"><span>Airflow</span></div>
-    <div class="tool-tile"><img src="assets/icons/n8n.svg" alt="" loading="lazy"><span>n8n</span></div>
-    <div class="tool-tile"><img src="assets/icons/mysql.svg" alt="" loading="lazy"><span>MySQL</span></div>
-    <div class="tool-tile"><img src="assets/icons/r.svg" alt="" loading="lazy"><span>R</span></div>
-    <div class="tool-tile"><img src="assets/icons/colab.svg" alt="" loading="lazy"><span>Colab</span></div>
-    <div class="tool-tile"><img src="assets/icons/api.svg" alt="" loading="lazy"><span>APIs</span></div>
-  </div>
+  <span class="section-counter-badge" id="layer-counter">01 / 05</span>
 </div>
 
-<div class="skills-grid">
-  <div class="skill-box">
-    <div class="skill-box-head"><span class="skill-tag">CORE</span><h3>Principais Competências</h3></div>
-    <div class="pill-list">
-      <span class="tech-pill"><img src="assets/icons/python.svg" alt="">Python</span>
-      <span class="tech-pill"><img src="assets/icons/sql.svg" alt="">SQL</span>
-      <span class="tech-pill"><img src="assets/icons/pandas.svg" alt="">pandas</span>
-      <span class="tech-pill"><img src="assets/icons/numpy.svg" alt="">NumPy</span>
-      <span class="tech-pill"><img src="assets/icons/scikitlearn.svg" alt="">scikit-learn</span>
-      <span class="tech-pill"><img src="assets/icons/powerbi.svg" alt="">Power BI</span>
-      <span class="tech-pill"><img src="assets/icons/looker.svg" alt="">Looker Studio</span>
-      <span class="tech-pill"><img src="assets/icons/git.svg" alt="">Git / GitHub</span>
+<section class="tech-system-shell interactive-surface" aria-label="Arquitetura técnica interativa em 3D">
+  <div class="tech-system-grid">
+    <!-- Left: 3D Isometric Floating Stack -->
+    <div class="stack-stage" role="tablist" aria-label="Camadas da stack de dados">
+      <button type="button" class="stack-layer is-active" data-layer="0" style="--layer:0" role="tab" aria-selected="true">
+        <span class="layer-code">DATA</span>
+        <span class="layer-name">Dados, SQL &amp; Engenharia</span>
+        <span class="layer-count">8 tools</span>
+      </button>
+      <button type="button" class="stack-layer" data-layer="1" style="--layer:1" role="tab" aria-selected="false">
+        <span class="layer-code">ML</span>
+        <span class="layer-name">Machine Learning Preditivo</span>
+        <span class="layer-count">6 tools</span>
+      </button>
+      <button type="button" class="stack-layer" data-layer="2" style="--layer:2" role="tab" aria-selected="false">
+        <span class="layer-code">AI</span>
+        <span class="layer-name">Deep Learning &amp; NLP</span>
+        <span class="layer-count">5 tools</span>
+      </button>
+      <button type="button" class="stack-layer" data-layer="3" style="--layer:3" role="tab" aria-selected="false">
+        <span class="layer-code">BI</span>
+        <span class="layer-name">Analytics, BI &amp; Visualização</span>
+        <span class="layer-count">7 tools</span>
+      </button>
+      <button type="button" class="stack-layer" data-layer="4" style="--layer:4" role="tab" aria-selected="false">
+        <span class="layer-code">OPS</span>
+        <span class="layer-name">Deploy, MLOps &amp; Automação</span>
+        <span class="layer-count">8 tools</span>
+      </button>
+    </div>
+
+    <!-- Right: Active Layer Inspector -->
+    <div class="stack-inspector">
+      <div class="inspector-top">
+        <span class="inspector-kicker">ACTIVE LAYER</span>
+        <span class="inspector-index" id="inspector-index">01 / 05</span>
+      </div>
+
+      <div class="inspector-panel is-active" data-panel="0">
+        <h3>Dados, SQL &amp; Engenharia</h3>
+        <p>Auditoria de integridade relacional, views enriquecidas, limpeza semântica, tratamento de nulos/outliers e pipelines analíticos escaláveis.</p>
+        <div class="pill-list">
+          <span class="tech-pill"><img src="assets/icons/python.svg" alt="">Python</span>
+          <span class="tech-pill"><img src="assets/icons/sql.svg" alt="">SQL</span>
+          <span class="tech-pill"><img src="assets/icons/postgresql.svg" alt="">PostgreSQL</span>
+          <span class="tech-pill"><img src="assets/icons/mysql.svg" alt="">MySQL</span>
+          <span class="tech-pill"><img src="assets/icons/pandas.svg" alt="">pandas</span>
+          <span class="tech-pill"><img src="assets/icons/numpy.svg" alt="">NumPy</span>
+          <span class="tech-pill"><img src="assets/icons/bigquery.svg" alt="">BigQuery</span>
+          <span class="tech-pill"><img src="assets/icons/spark.svg" alt="">Apache Spark</span>
+        </div>
+      </div>
+
+      <div class="inspector-panel" data-panel="1">
+        <h3>Machine Learning Preditivo</h3>
+        <p>Classificação, regressão, credit scoring e séries temporais com validação cruzada estratificada sem data leakage e calibração de threshold orientada a negócio.</p>
+        <div class="pill-list">
+          <span class="tech-pill"><img src="assets/icons/scikitlearn.svg" alt="">scikit-learn</span>
+          <span class="tech-pill"><img src="assets/icons/xgboost.svg" alt="">XGBoost</span>
+          <span class="tech-pill"><img src="assets/icons/scipy.svg" alt="">SciPy</span>
+          <span class="tech-pill"><img src="assets/icons/r.svg" alt="">R</span>
+          <span class="tech-pill"><img src="assets/icons/python.svg" alt="">Credit Scoring</span>
+          <span class="tech-pill"><img src="assets/icons/plotly.svg" alt="">Time Series</span>
+        </div>
+      </div>
+
+      <div class="inspector-panel" data-panel="2">
+        <h3>Deep Learning &amp; NLP</h3>
+        <p>Redes neurais densas para regressão não linear de alta dimensionalidade, pré-processamento textual, vetorização e motores de recomendação por similaridade do cosseno.</p>
+        <div class="pill-list">
+          <span class="tech-pill"><img src="assets/icons/tensorflow.svg" alt="">TensorFlow</span>
+          <span class="tech-pill"><img src="assets/icons/keras.svg" alt="">Keras</span>
+          <span class="tech-pill"><img src="assets/icons/scikitlearn.svg" alt="">CountVectorizer / TF-IDF</span>
+          <span class="tech-pill"><img src="assets/icons/python.svg" alt="">NeatText</span>
+          <span class="tech-pill"><img src="assets/icons/api.svg" alt="">Cosine Similarity</span>
+        </div>
+      </div>
+
+      <div class="inspector-panel" data-panel="3">
+        <h3>Analytics, BI &amp; Visualização</h3>
+        <p>Tradução de métricas estatísticas em painéis executivos interativos, storytelling de dados para tomada de decisão e acompanhamento de KPIs operacionais.</p>
+        <div class="pill-list">
+          <span class="tech-pill"><img src="assets/icons/powerbi.svg" alt="">Power BI</span>
+          <span class="tech-pill"><img src="assets/icons/looker.svg" alt="">Looker Studio</span>
+          <span class="tech-pill"><img src="assets/icons/tableau.svg" alt="">Tableau</span>
+          <span class="tech-pill"><img src="assets/icons/plotly.svg" alt="">Plotly</span>
+          <span class="tech-pill"><img src="assets/icons/seaborn.svg" alt="">Seaborn</span>
+          <span class="tech-pill"><img src="assets/icons/matplotlib.svg" alt="">Matplotlib</span>
+          <span class="tech-pill"><img src="assets/icons/chartjs.svg" alt="">Chart.js</span>
+        </div>
+      </div>
+
+      <div class="inspector-panel" data-panel="4">
+        <h3>Deploy, MLOps &amp; Automação</h3>
+        <p>Empacotamento de pipelines treinados (.joblib / .h5), APIs e aplicações web em Flask/Streamlit, testes automatizados, controle de versão e fluxos no n8n.</p>
+        <div class="pill-list">
+          <span class="tech-pill"><img src="assets/icons/flask.svg" alt="">Flask</span>
+          <span class="tech-pill"><img src="assets/icons/streamlit.svg" alt="">Dash / Streamlit</span>
+          <span class="tech-pill"><img src="assets/icons/mlflow.svg" alt="">MLflow</span>
+          <span class="tech-pill"><img src="assets/icons/airflow.svg" alt="">Airflow</span>
+          <span class="tech-pill"><img src="assets/icons/n8n.svg" alt="">n8n</span>
+          <span class="tech-pill"><img src="assets/icons/git.svg" alt="">Git / GitHub</span>
+          <span class="tech-pill"><img src="assets/icons/pytest.svg" alt="">pytest</span>
+          <span class="tech-pill"><img src="assets/icons/jupyter.svg" alt="">Jupyter &amp; Colab</span>
+        </div>
+      </div>
+
+      <div class="inspector-hint">Passe o mouse ou clique nas camadas 3D ao lado para inspecionar</div>
     </div>
   </div>
 
-  <div class="skill-box">
-    <div class="skill-box-head"><span class="skill-tag">DATA</span><h3>Análise, Dados &amp; Visualização</h3></div>
-    <div class="pill-list">
-      <span class="tech-pill"><img src="assets/icons/r.svg" alt="">R</span>
-      <span class="tech-pill"><img src="assets/icons/tableau.svg" alt="">Tableau</span>
-      <span class="tech-pill"><img src="assets/icons/postgresql.svg" alt="">PostgreSQL</span>
-      <span class="tech-pill"><img src="assets/icons/mysql.svg" alt="">MySQL</span>
-      <span class="tech-pill"><img src="assets/icons/scipy.svg" alt="">SciPy</span>
-      <span class="tech-pill"><img src="assets/icons/matplotlib.svg" alt="">Matplotlib</span>
-      <span class="tech-pill"><img src="assets/icons/seaborn.svg" alt="">Seaborn</span>
-      <span class="tech-pill"><img src="assets/icons/plotly.svg" alt="">Plotly</span>
-      <span class="tech-pill"><img src="assets/icons/streamlit.svg" alt="">Dash / Streamlit</span>
-      <span class="tech-pill"><img src="assets/icons/api.svg" alt="">APIs &amp; Web Scraping</span>
+  <!-- Dual-Track Infinite Logo Tiles Marquee inside the Tech System Shell -->
+  <div class="stack-marquee" aria-label="Ferramentas em movimento contínuo">
+    <div class="stack-track stack-track--a">
+      <div class="tool-tile"><img src="assets/icons/python.svg" alt="" loading="lazy"><span>Python</span></div>
+      <div class="tool-tile"><img src="assets/icons/sql.svg" alt="" loading="lazy"><span>SQL</span></div>
+      <div class="tool-tile"><img src="assets/icons/postgresql.svg" alt="" loading="lazy"><span>PostgreSQL</span></div>
+      <div class="tool-tile"><img src="assets/icons/pandas.svg" alt="" loading="lazy"><span>pandas</span></div>
+      <div class="tool-tile"><img src="assets/icons/numpy.svg" alt="" loading="lazy"><span>NumPy</span></div>
+      <div class="tool-tile"><img src="assets/icons/scikitlearn.svg" alt="" loading="lazy"><span>scikit-learn</span></div>
+      <div class="tool-tile"><img src="assets/icons/xgboost.svg" alt="" loading="lazy"><span>XGBoost</span></div>
+      <div class="tool-tile"><img src="assets/icons/tensorflow.svg" alt="" loading="lazy"><span>TensorFlow</span></div>
+      <div class="tool-tile"><img src="assets/icons/keras.svg" alt="" loading="lazy"><span>Keras</span></div>
+      <div class="tool-tile"><img src="assets/icons/powerbi.svg" alt="" loading="lazy"><span>Power BI</span></div>
+      <div class="tool-tile"><img src="assets/icons/looker.svg" alt="" loading="lazy"><span>Looker Studio</span></div>
+      <div class="tool-tile"><img src="assets/icons/git.svg" alt="" loading="lazy"><span>Git</span></div>
+      <div class="tool-tile"><img src="assets/icons/github.svg" alt="" loading="lazy"><span>GitHub</span></div>
+      <div class="tool-tile"><img src="assets/icons/jupyter.svg" alt="" loading="lazy"><span>Jupyter</span></div>
+    </div>
+    <div class="stack-track stack-track--b">
+      <div class="tool-tile"><img src="assets/icons/flask.svg" alt="" loading="lazy"><span>Flask</span></div>
+      <div class="tool-tile"><img src="assets/icons/streamlit.svg" alt="" loading="lazy"><span>Streamlit</span></div>
+      <div class="tool-tile"><img src="assets/icons/plotly.svg" alt="" loading="lazy"><span>Plotly</span></div>
+      <div class="tool-tile"><img src="assets/icons/seaborn.svg" alt="" loading="lazy"><span>Seaborn</span></div>
+      <div class="tool-tile"><img src="assets/icons/matplotlib.svg" alt="" loading="lazy"><span>Matplotlib</span></div>
+      <div class="tool-tile"><img src="assets/icons/tableau.svg" alt="" loading="lazy"><span>Tableau</span></div>
+      <div class="tool-tile"><img src="assets/icons/bigquery.svg" alt="" loading="lazy"><span>BigQuery</span></div>
+      <div class="tool-tile"><img src="assets/icons/spark.svg" alt="" loading="lazy"><span>Spark</span></div>
+      <div class="tool-tile"><img src="assets/icons/mlflow.svg" alt="" loading="lazy"><span>MLflow</span></div>
+      <div class="tool-tile"><img src="assets/icons/airflow.svg" alt="" loading="lazy"><span>Airflow</span></div>
+      <div class="tool-tile"><img src="assets/icons/n8n.svg" alt="" loading="lazy"><span>n8n</span></div>
+      <div class="tool-tile"><img src="assets/icons/mysql.svg" alt="" loading="lazy"><span>MySQL</span></div>
+      <div class="tool-tile"><img src="assets/icons/r.svg" alt="" loading="lazy"><span>R</span></div>
+      <div class="tool-tile"><img src="assets/icons/colab.svg" alt="" loading="lazy"><span>Colab</span></div>
+      <div class="tool-tile"><img src="assets/icons/api.svg" alt="" loading="lazy"><span>APIs</span></div>
     </div>
   </div>
+</section>
 
-  <div class="skill-box">
-    <div class="skill-box-head"><span class="skill-tag">ML</span><h3>Deep Learning &amp; Engenharia</h3></div>
-    <div class="pill-list">
-      <span class="tech-pill"><img src="assets/icons/xgboost.svg" alt="">XGBoost</span>
-      <span class="tech-pill"><img src="assets/icons/tensorflow.svg" alt="">TensorFlow</span>
-      <span class="tech-pill"><img src="assets/icons/keras.svg" alt="">Keras</span>
-      <span class="tech-pill"><img src="assets/icons/spark.svg" alt="">Spark</span>
-      <span class="tech-pill"><img src="assets/icons/bigquery.svg" alt="">BigQuery</span>
-      <span class="tech-pill"><img src="assets/icons/mlflow.svg" alt="">MLflow</span>
-      <span class="tech-pill"><img src="assets/icons/airflow.svg" alt="">Airflow</span>
-      <span class="tech-pill"><img src="assets/icons/flask.svg" alt="">Flask</span>
+<!-- ==================== BENTO: 3D GLOBE + LIVE ML TELEMETRY ==================== -->
+<div class="bento-duo-grid">
+  <!-- Card 1: 3D Dotted Globe — Maceió, AL -->
+  <article class="bento-panel interactive-surface">
+    <div class="bento-panel-top">
+      <span class="bento-kicker">🌐 LOCALIZAÇÃO &amp; OPERAÇÃO</span>
+      <span class="bento-coords">BR · UTC-03</span>
     </div>
-  </div>
 
-  <div class="skill-box">
-    <div class="skill-box-head"><span class="skill-tag">OPS</span><h3>Ferramentas &amp; Automação</h3></div>
-    <div class="pill-list">
-      <span class="tech-pill"><img src="assets/icons/jupyter.svg" alt="">Jupyter Notebook / Lab</span>
-      <span class="tech-pill"><img src="assets/icons/colab.svg" alt="">Google Colab</span>
-      <span class="tech-pill"><img src="assets/icons/pytest.svg" alt="">pytest</span>
-      <span class="tech-pill"><img src="assets/icons/python.svg" alt="">logging</span>
-      <span class="tech-pill"><img src="assets/icons/anaconda.svg" alt="">conda / venv</span>
-      <span class="tech-pill"><img src="assets/icons/n8n.svg" alt="">n8n</span>
+    <div class="globe-stage" aria-hidden="true">
+      <div class="globe-orbit globe-orbit--a"></div>
+      <div class="globe-orbit globe-orbit--b"></div>
+      <div class="globe-sphere">
+        <div class="globe-meridian globe-meridian--a"></div>
+        <div class="globe-meridian globe-meridian--b"></div>
+        <!-- Stylized Americas / Brazil silhouette -->
+        <svg class="globe-continents" viewBox="0 0 200 200" fill="none">
+          <path d="M56 38 C72 34, 88 44, 84 60 C79 73, 66 76, 70 88 C78 92, 95 88, 108 98 C122 108, 128 124, 118 142 C108 158, 96 170, 88 166 C82 152, 84 134, 76 118 C68 104, 54 90, 48 72 C44 56, 46 42, 56 38 Z" fill="rgba(168, 85, 247, 0.22)" stroke="rgba(192, 132, 252, 0.45)" stroke-width="1.2"/>
+          <path d="M136 44 C150 40, 166 50, 164 68 C162 84, 148 96, 140 86 C132 76, 126 52, 136 44 Z" fill="rgba(168, 85, 247, 0.14)" stroke="rgba(192, 132, 252, 0.3)" stroke-width="1"/>
+        </svg>
+        <!-- Pulsing Pin on Maceió (Northeast coast of Brazil) -->
+        <div class="city-beacon" style="top: 57%; left: 61%;">
+          <span class="beacon-core"></span>
+          <span class="beacon-ring beacon-ring--1"></span>
+          <span class="beacon-ring beacon-ring--2"></span>
+          <span class="beacon-tag">MACEIÓ</span>
+        </div>
+      </div>
     </div>
-  </div>
+
+    <div class="bento-panel-foot">
+      <h3>Maceió, AL · Brasil</h3>
+      <div class="bento-live-line">
+        <span class="status-dot"></span>
+        <span>ONLINE · LOCAL TIME <strong id="maceio-clock-bento">--:--:--</strong> BRT</span>
+      </div>
+      <p>Atuação presencial em Maceió-AL, híbrida ou 100% remota para times de Dados, BI &amp; Engenharia.</p>
+    </div>
+  </article>
+
+  <!-- Card 2: Live ML Pipeline & Signal Equalizer -->
+  <article class="bento-panel interactive-surface">
+    <div class="bento-panel-top">
+      <span class="bento-kicker">⚡ TELEMETRIA DE MODELOS</span>
+      <span class="bento-coords">END-TO-END PIPELINE</span>
+    </div>
+
+    <div class="pipeline-flow">
+      <div class="pipe-node">
+        <span class="pipe-step">01</span>
+        <strong>SQL &amp; Audit</strong>
+        <small>PostgreSQL · Views</small>
+      </div>
+      <div class="pipe-connector" aria-hidden="true"><span class="pipe-pulse"></span></div>
+      <div class="pipe-node">
+        <span class="pipe-step">02</span>
+        <strong>Feature Eng</strong>
+        <small>pandas · Clean</small>
+      </div>
+      <div class="pipe-connector" aria-hidden="true"><span class="pipe-pulse"></span></div>
+      <div class="pipe-node">
+        <span class="pipe-step">03</span>
+        <strong>Model &amp; CV</strong>
+        <small>XGBoost · Keras</small>
+      </div>
+      <div class="pipe-connector" aria-hidden="true"><span class="pipe-pulse"></span></div>
+      <div class="pipe-node pipe-node--live">
+        <span class="pipe-step">04</span>
+        <strong>Deploy Web</strong>
+        <small>Flask · Dashboards</small>
+      </div>
+    </div>
+
+    <!-- 24 Animated Signal Waveform Bars -->
+    <div class="signal-waveform" aria-hidden="true">
+      <span style="--i:0"></span><span style="--i:1"></span><span style="--i:2"></span><span style="--i:3"></span>
+      <span style="--i:4"></span><span style="--i:5"></span><span style="--i:6"></span><span style="--i:7"></span>
+      <span style="--i:8"></span><span style="--i:9"></span><span style="--i:10"></span><span style="--i:11"></span>
+      <span style="--i:12"></span><span style="--i:13"></span><span style="--i:14"></span><span style="--i:15"></span>
+      <span style="--i:16"></span><span style="--i:17"></span><span style="--i:18"></span><span style="--i:19"></span>
+      <span style="--i:20"></span><span style="--i:21"></span><span style="--i:22"></span><span style="--i:23"></span>
+    </div>
+
+    <div class="telemetry-stats">
+      <div class="tele-chip">
+        <span class="tele-val">≤ 24,57%</span>
+        <span class="tele-lbl">Inadimplência WKD (Meta ≤ 25%)</span>
+      </div>
+      <div class="tele-chip">
+        <span class="tele-val">R² 96,8%</span>
+        <span class="tele-lbl">XGBoost Energia Eólica</span>
+      </div>
+      <div class="tele-chip">
+        <span class="tele-val">R² 74,2%</span>
+        <span class="tele-lbl">Rede Neural Keras (+210k linhas)</span>
+      </div>
+      <div class="tele-chip">
+        <span class="tele-val">3.683</span>
+        <span class="tele-lbl">Cursos Vetorizados (NLP)</span>
+      </div>
+    </div>
+  </article>
 </div>
-```
 
-```{=html}
-<div class="section-eyebrow">$ git log --experiencia --oneline</div>
-```
-
-## Trajetória & Formação {.section-heading}
-
-```{=html}
-<div class="info-card">
-  <h3>SEMGE — Secretaria Municipal de Gestão de Pessoas e Patrimônio · Estagiário</h3>
-  <div class="info-period">Maceió/AL · Fev/2024 – Fev/2026</div>
-  <p style="margin-bottom:0; color:#d1d5db;">
-    Coleta, organização, conferência e análise de dados para relatórios gerenciais e suporte à tomada de decisão, além de melhoria de fluxos internos e apoio em apresentações institucionais.
-  </p>
+<!-- ==================== CAREER GIT-LOG GRAPH ==================== -->
+<div class="section-head-row" style="margin-top: 3.4rem;">
+  <div>
+    <div class="section-eyebrow">● TRAJETÓRIA &amp; FORMAÇÃO · $ git log --career --graph</div>
+    <h2 class="section-heading-clean">Experiência &amp; Base Acadêmica</h2>
+  </div>
+  <a href="sobre.html" class="section-link-pill magnetic">VER HISTÓRICO COMPLETO <span>→</span></a>
 </div>
-```
 
-[Ver experiência completa, formação e certificados →](sobre.qmd){.btn .btn-outline-primary .mt-1 .magnetic}
+<section class="career-graph-shell interactive-surface">
+  <div class="career-nodes-grid">
+    <article class="career-node">
+      <div class="career-node-top">
+        <span class="career-year">FEV/2024 – FEV/2026</span>
+        <span class="career-badge">SETOR PÚBLICO</span>
+      </div>
+      <div class="career-icon-box">🏛️</div>
+      <h3>SEMGE · Maceió/AL</h3>
+      <div class="career-role">Estagiário em Dados &amp; Gestão</div>
+      <p>Coleta, auditoria, tratamento e análise de dados para relatórios gerenciais, melhoria de processos internos e suporte direto à tomada de decisão.</p>
+    </article>
+
+    <article class="career-node career-node--featured">
+      <div class="career-node-top">
+        <span class="career-year">2023 – 2027</span>
+        <span class="career-badge career-badge--live">EM CURSO</span>
+      </div>
+      <div class="career-icon-box">&lt;/&gt;</div>
+      <h3>UNIASSELVI</h3>
+      <div class="career-role">Bacharelado em Engenharia de Software</div>
+      <p>Base sólida em arquitetura de sistemas, algoritmos, engenharia de requisitos, bancos de dados relacionais e desenvolvimento de software.</p>
+    </article>
+
+    <article class="career-node career-node--featured">
+      <div class="career-node-top">
+        <span class="career-year">2024 – ATUAL</span>
+        <span class="career-badge career-badge--live">ESPECIALIZAÇÃO</span>
+      </div>
+      <div class="career-icon-box">🧠</div>
+      <h3>EBAC · Udemy · ADAPTA</h3>
+      <div class="career-role">Ciência de Dados, ML &amp; Inteligência Artificial</div>
+      <p>Formação intensiva orientada a projetos reais de Machine Learning, Deep Learning, SQL, Power BI e aplicações práticas de IA.</p>
+    </article>
+  </div>
+</section>
+```

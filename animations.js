@@ -5,7 +5,86 @@
   const supportsFinePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
 
   /* ----------------------------------------------------------
-   * 1. Top Scroll Progress Bar
+   * 1. Seamless Dual-Track Marquee Duplication
+   * ---------------------------------------------------------- */
+  function initMarquee() {
+    document.querySelectorAll('.stack-track').forEach((track) => {
+      if (track.dataset.cloned) return;
+      Array.from(track.children).forEach((child) => {
+        const clone = child.cloneNode(true);
+        clone.setAttribute('aria-hidden', 'true');
+        track.appendChild(clone);
+      });
+      track.dataset.cloned = 'true';
+    });
+  }
+
+  /* ----------------------------------------------------------
+   * 2. Floating Glass Capsule Navbar State
+   * ---------------------------------------------------------- */
+  function initNavbarState() {
+    const nav = document.querySelector('#quarto-header .navbar');
+    if (!nav) return;
+    const update = () => nav.classList.toggle('nav-solid', window.scrollY > 20);
+    window.addEventListener('scroll', update, { passive: true });
+    update();
+  }
+
+  /* ----------------------------------------------------------
+   * 3. Interactive 3D Isometric Tech System Inspector
+   * ---------------------------------------------------------- */
+  function initTechSystem3D() {
+    const layers = Array.from(document.querySelectorAll('.stack-layer[data-layer]'));
+    const panels = Array.from(document.querySelectorAll('.inspector-panel[data-panel]'));
+    const idxEl = document.getElementById('inspector-index');
+    const headIdxEl = document.getElementById('layer-counter');
+    if (!layers.length || !panels.length) return;
+
+    let activeIdx = 0;
+    let userInteracted = false;
+    let cycleTimer = null;
+
+    function activateLayer(index, fromUser = false) {
+      activeIdx = index;
+      if (fromUser) {
+        userInteracted = true;
+        if (cycleTimer) {
+          window.clearInterval(cycleTimer);
+          cycleTimer = null;
+        }
+      }
+
+      layers.forEach((btn, i) => {
+        const isCurrent = i === index;
+        btn.classList.toggle('is-active', isCurrent);
+        btn.setAttribute('aria-selected', isCurrent ? 'true' : 'false');
+      });
+
+      panels.forEach((panel, i) => {
+        panel.classList.toggle('is-active', i === index);
+      });
+
+      const formatted = `0${index + 1} / 0${layers.length}`;
+      if (idxEl) idxEl.textContent = formatted;
+      if (headIdxEl) headIdxEl.textContent = formatted;
+    }
+
+    layers.forEach((btn, idx) => {
+      btn.addEventListener('click', () => activateLayer(idx, true));
+      btn.addEventListener('pointerenter', () => {
+        if (supportsFinePointer) activateLayer(idx, true);
+      });
+    });
+
+    // Gentle auto-cycle every 4.2s until the visitor hovers/clicks a layer
+    cycleTimer = window.setInterval(() => {
+      if (document.hidden || userInteracted) return;
+      activateLayer((activeIdx + 1) % layers.length, false);
+    }, 4200);
+  }
+
+  /* ----------------------------------------------------------
+   * 4. Top Laser Scroll Progress Bar
    * ---------------------------------------------------------- */
   function initScrollProgress() {
     const bar = document.createElement('div');
@@ -33,7 +112,7 @@
   }
 
   /* ----------------------------------------------------------
-   * 2. Ambient Drifting Data Science Code Layer & Cursor Glow
+   * 5. Ambient Drifting Data Science Code & Cursor Spotlight
    * ---------------------------------------------------------- */
   function initAmbientAtmosphere() {
     const codeLayer = document.createElement('div');
@@ -53,7 +132,7 @@
     });
     document.body.prepend(codeLayer);
 
-    if (!prefersReducedMotion && supportsFinePointer) {
+    if (supportsFinePointer) {
       const glow = document.createElement('div');
       glow.className = 'global-cursor-glow';
       glow.setAttribute('aria-hidden', 'true');
@@ -78,7 +157,7 @@
   }
 
   /* ----------------------------------------------------------
-   * 3. Hero Typewriter Effect
+   * 6. Hero Typewriter Effect (Always live!)
    * ---------------------------------------------------------- */
   function initTypewriter() {
     const el = document.getElementById('hero-typewriter');
@@ -87,14 +166,9 @@
     const rawWords = el.getAttribute('data-words');
     const words = rawWords
       ? rawWords.split('|').map((w) => w.trim()).filter(Boolean)
-      : ['Ciência de Dados', 'Análise de Dados', 'Machine Learning', 'SQL & Python'];
+      : ['"Ciência de Dados"', '"Machine Learning"', '"Análise de Dados"', '"SQL & Python"'];
 
     if (!words.length) return;
-
-    if (prefersReducedMotion) {
-      el.textContent = words.join(' · ');
-      return;
-    }
 
     let wordIndex = 0;
     let charIndex = words[0].length;
@@ -115,32 +189,33 @@
         if (charIndex <= 0) {
           isDeleting = false;
           wordIndex = (wordIndex + 1) % words.length;
-          window.setTimeout(tick, 280);
+          window.setTimeout(tick, 260);
           return;
         }
-        window.setTimeout(tick, 40);
+        window.setTimeout(tick, 36);
       } else {
         charIndex += 1;
         el.textContent = currentWord.slice(0, charIndex);
 
         if (charIndex >= currentWord.length) {
           isDeleting = true;
-          window.setTimeout(tick, 1800);
+          window.setTimeout(tick, 1750);
           return;
         }
-        window.setTimeout(tick, 72);
+        window.setTimeout(tick, 68);
       }
     }
 
-    window.setTimeout(tick, 1500);
+    window.setTimeout(tick, 1400);
   }
 
   /* ----------------------------------------------------------
-   * 4. Live Maceió, AL Clock
+   * 7. Live Maceió, AL Clocks (Hero + 3D Globe Bento)
    * ---------------------------------------------------------- */
-  function initMaceioClock() {
-    const el = document.getElementById('maceio-clock');
-    if (!el) return;
+  function initMaceioClocks() {
+    const ids = ['maceio-clock', 'maceio-clock-bento'];
+    const els = ids.map((id) => document.getElementById(id)).filter(Boolean);
+    if (!els.length) return;
 
     const formatter = new Intl.DateTimeFormat('pt-BR', {
       timeZone: 'America/Maceio',
@@ -151,7 +226,10 @@
     });
 
     function renderTime() {
-      el.textContent = formatter.format(new Date());
+      const nowStr = formatter.format(new Date());
+      els.forEach((el) => {
+        el.textContent = nowStr;
+      });
     }
 
     renderTime();
@@ -159,10 +237,9 @@
   }
 
   /* ----------------------------------------------------------
-   * 5. Animated Metric Counters
+   * 8. Animated Metric Counters
    * ---------------------------------------------------------- */
   function initCounters() {
-    if (prefersReducedMotion) return;
     const counters = document.querySelectorAll('[data-count]');
     if (!counters.length) return;
 
@@ -171,7 +248,7 @@
       const suffix = el.getAttribute('data-suffix') || '';
       if (!Number.isFinite(target)) return;
 
-      const duration = 900;
+      const duration = 950;
       const start = performance.now();
 
       function step(now) {
@@ -187,58 +264,48 @@
   }
 
   /* ----------------------------------------------------------
-   * 6. Scroll Reveal (IntersectionObserver)
+   * 9. Scroll Reveal (IntersectionObserver)
    * ---------------------------------------------------------- */
   function initScrollReveal() {
-    if (prefersReducedMotion || typeof IntersectionObserver === 'undefined') {
-      return;
-    }
+    if (prefersReducedMotion || typeof IntersectionObserver === 'undefined') return;
 
-    const selector = '.quarto-grid-item, .skill-box, .info-card';
+    const selector = '.quarto-grid-item, .tech-system-shell, .bento-panel, .career-node, .info-card';
     const elements = Array.from(document.querySelectorAll(selector));
     if (!elements.length) return;
 
     elements.forEach((el, idx) => {
       el.classList.add('reveal-hidden');
-      const staggerMs = (idx % 3) * 80;
-      el.style.transitionDelay = `${staggerMs}ms`;
+      el.style.transitionDelay = `${(idx % 3) * 75}ms`;
     });
 
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
           if (!entry.isIntersecting) return;
-
           const target = entry.target;
           target.classList.remove('reveal-hidden');
           target.classList.add('reveal-visible');
           observer.unobserve(target);
-
           window.setTimeout(() => {
             target.style.transitionDelay = '';
-            target.style.willChange = 'auto';
           }, 750);
         });
       },
-      {
-        threshold: 0.08,
-        rootMargin: '0px 0px -24px 0px',
-      }
+      { threshold: 0.08, rootMargin: '0px 0px -20px 0px' }
     );
 
     elements.forEach((el) => observer.observe(el));
   }
 
   /* ----------------------------------------------------------
-   * 7. Purple Cursor Spotlight + Subtle 3D Tilt on Cards
+   * 10. Purple Cursor Spotlight + Subtle 3D Tilt
    * ---------------------------------------------------------- */
   function initSpotlightAndTilt() {
-    if (prefersReducedMotion || !supportsFinePointer) return;
+    if (!supportsFinePointer) return;
 
-    const cards = document.querySelectorAll('.quarto-grid-item, .skill-box');
-    if (!cards.length) return;
-
-    cards.forEach((card) => {
+    const surfaces = document.querySelectorAll('.interactive-surface, .quarto-grid-item');
+    surfaces.forEach((card) => {
+      const isProjectCard = card.classList.contains('quarto-grid-item');
       let rafId = null;
 
       card.addEventListener(
@@ -252,39 +319,38 @@
             const rect = card.getBoundingClientRect();
             const x = clientX - rect.left;
             const y = clientY - rect.top;
-            const px = (x / rect.width) - 0.5;
-            const py = (y / rect.height) - 0.5;
-            const rx = (-py * 4.5).toFixed(2);
-            const ry = (px * 4.5).toFixed(2);
-
-            card.classList.add('tilt-active');
             card.style.setProperty('--mouse-x', `${x.toFixed(1)}px`);
             card.style.setProperty('--mouse-y', `${y.toFixed(1)}px`);
-            card.style.setProperty('--rx', `${rx}deg`);
-            card.style.setProperty('--ry', `${ry}deg`);
+
+            if (isProjectCard && !prefersReducedMotion) {
+              const px = (x / rect.width) - 0.5;
+              const py = (y / rect.height) - 0.5;
+              card.classList.add('tilt-active');
+              card.style.setProperty('--rx', `${(-py * 4).toFixed(2)}deg`);
+              card.style.setProperty('--ry', `${(px * 4).toFixed(2)}deg`);
+            }
             rafId = null;
           });
         },
         { passive: true }
       );
 
-      card.addEventListener('pointerleave', () => {
-        card.classList.remove('tilt-active');
-        card.style.setProperty('--rx', '0deg');
-        card.style.setProperty('--ry', '0deg');
-      });
+      if (isProjectCard) {
+        card.addEventListener('pointerleave', () => {
+          card.classList.remove('tilt-active');
+          card.style.setProperty('--rx', '0deg');
+          card.style.setProperty('--ry', '0deg');
+        });
+      }
     });
   }
 
   /* ----------------------------------------------------------
-   * 8. Magnetic Buttons
+   * 11. Magnetic Buttons
    * ---------------------------------------------------------- */
   function initMagneticButtons() {
     if (prefersReducedMotion || !supportsFinePointer) return;
-    const buttons = document.querySelectorAll('.magnetic');
-    if (!buttons.length) return;
-
-    buttons.forEach((btn) => {
+    document.querySelectorAll('.magnetic').forEach((btn) => {
       btn.addEventListener('pointermove', (event) => {
         const rect = btn.getBoundingClientRect();
         const dx = (event.clientX - (rect.left + rect.width / 2)) * 0.16;
@@ -292,7 +358,6 @@
         btn.style.setProperty('--mag-x', `${dx.toFixed(1)}px`);
         btn.style.setProperty('--mag-y', `${dy.toFixed(1)}px`);
       });
-
       btn.addEventListener('pointerleave', () => {
         btn.style.setProperty('--mag-x', '0px');
         btn.style.setProperty('--mag-y', '0px');
@@ -300,36 +365,14 @@
     });
   }
 
-  /* ----------------------------------------------------------
-   * 9. Seamless Marquee Duplication + Solid Navbar on Scroll
-   * ---------------------------------------------------------- */
-  function initMarquee() {
-    document.querySelectorAll('.stack-track').forEach((track) => {
-      if (track.dataset.cloned) return;
-      Array.from(track.children).forEach((child) => {
-        const clone = child.cloneNode(true);
-        clone.setAttribute('aria-hidden', 'true');
-        track.appendChild(clone);
-      });
-      track.dataset.cloned = 'true';
-    });
-  }
-
-  function initNavbarState() {
-    const nav = document.querySelector('#quarto-header .navbar');
-    if (!nav) return;
-    const update = () => nav.classList.toggle('nav-solid', window.scrollY > 24);
-    window.addEventListener('scroll', update, { passive: true });
-    update();
-  }
-
   function init() {
     initMarquee();
     initNavbarState();
+    initTechSystem3D();
     initScrollProgress();
     initAmbientAtmosphere();
     initTypewriter();
-    initMaceioClock();
+    initMaceioClocks();
     initCounters();
     initScrollReveal();
     initSpotlightAndTilt();
