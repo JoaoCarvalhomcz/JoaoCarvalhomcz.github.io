@@ -10,9 +10,7 @@ website:
   description: "Portfólio de Ciência de Dados, Análise de Dados e Machine Learning — João Carvalho"
   site-url: "https://joaocarvalhomcz.github.io"
   repo-url: "https://github.com/JoaoCarvalhomcz/JoaoCarvalhomcz.github.io"
-  search:
-    location: navbar
-    type: overlay
+  search: false
   navbar:
     pinned: true
     left:

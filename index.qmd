@@ -66,8 +66,8 @@ listing:
         <span class="metric-label">Ferramentas na Stack</span>
       </div>
       <div class="metric-item">
-        <span class="metric-value">B2</span>
-        <span class="metric-label">Inglês · Alemão Inic.</span>
+        <span class="metric-value">Poliglota</span>
+        <span class="metric-label">PT · Inglês B2 · Alemão</span>
       </div>
     </div>
 
@@ -301,36 +301,36 @@ listing:
     </div>
   </article>
 
-  <!-- Card 2: Live ML Pipeline & Signal Equalizer -->
+  <!-- Card 2: Impacto Real & Como Eu Trabalho (Claro para Recrutadores e Gestores) -->
   <article class="bento-panel interactive-surface">
     <div class="bento-panel-top">
-      <span class="bento-kicker">⚡ TELEMETRIA DE MODELOS</span>
-      <span class="bento-coords">END-TO-END PIPELINE</span>
+      <span class="bento-kicker">🎯 IMPACTO NA PRÁTICA</span>
+      <span class="bento-coords">DO DADO BRUTO AO RESULTADO</span>
     </div>
 
     <div class="pipeline-flow">
       <div class="pipe-node">
         <span class="pipe-step">01</span>
-        <strong>SQL &amp; Audit</strong>
-        <small>PostgreSQL · Views</small>
+        <strong>Dados Limpos</strong>
+        <small>Organização &amp; SQL</small>
       </div>
       <div class="pipe-connector" aria-hidden="true"><span class="pipe-pulse"></span></div>
       <div class="pipe-node">
         <span class="pipe-step">02</span>
-        <strong>Feature Eng</strong>
-        <small>pandas · Clean</small>
+        <strong>Análise &amp; BI</strong>
+        <small>Visão de Negócio</small>
       </div>
       <div class="pipe-connector" aria-hidden="true"><span class="pipe-pulse"></span></div>
       <div class="pipe-node">
         <span class="pipe-step">03</span>
-        <strong>Model &amp; CV</strong>
-        <small>XGBoost · Keras</small>
+        <strong>IA Preditiva</strong>
+        <small>Prever Riscos &amp; Vendas</small>
       </div>
       <div class="pipe-connector" aria-hidden="true"><span class="pipe-pulse"></span></div>
       <div class="pipe-node pipe-node--live">
         <span class="pipe-step">04</span>
-        <strong>Deploy Web</strong>
-        <small>Flask · Dashboards</small>
+        <strong>Sistema no Ar</strong>
+        <small>Apps &amp; Dashboards</small>
       </div>
     </div>
 
@@ -346,20 +346,20 @@ listing:
 
     <div class="telemetry-stats">
       <div class="tele-chip">
-        <span class="tele-val">≤ 24,57%</span>
-        <span class="tele-lbl">Inadimplência WKD (Meta ≤ 25%)</span>
+        <span class="tele-val">Queda de Calote</span>
+        <span class="tele-lbl">Inadimplência reduzida de 35% para 24,5%</span>
       </div>
       <div class="tele-chip">
-        <span class="tele-val">R² 96,8%</span>
-        <span class="tele-lbl">XGBoost Energia Eólica</span>
+        <span class="tele-val">97% de Precisão</span>
+        <span class="tele-lbl">Previsão de geração de energia eólica</span>
       </div>
       <div class="tele-chip">
-        <span class="tele-val">R² 74,2%</span>
-        <span class="tele-lbl">Rede Neural Keras (+210k linhas)</span>
+        <span class="tele-val">+210 Mil Itens</span>
+        <span class="tele-lbl">Precificação automática com Rede Neural</span>
       </div>
       <div class="tele-chip">
-        <span class="tele-val">3.683</span>
-        <span class="tele-lbl">Cursos Vetorizados (NLP)</span>
+        <span class="tele-val">+3.600 Cursos</span>
+        <span class="tele-lbl">Recomendador inteligente + painel web</span>
       </div>
     </div>
   </article>
