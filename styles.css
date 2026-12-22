@@ -791,14 +791,25 @@ a:hover {
 }
 
 .quarto-grid-item .card-img-top {
+  margin: 0 !important;
   aspect-ratio: 16 / 9;
-  object-fit: cover;
+  overflow: hidden;
   border-bottom: 1px solid rgba(192, 132, 252, 0.16);
+}
+
+.quarto-grid-item .card-img-top img,
+.quarto-grid-item img.thumbnail-image {
+  width: 100% !important;
+  height: 100% !important;
+  max-height: none !important;
+  object-fit: cover !important;
+  display: block;
   transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1), filter 0.35s ease;
 }
 
-.quarto-grid-item:hover .card-img-top {
-  transform: scale(1.045);
+.quarto-grid-item:hover .card-img-top img,
+.quarto-grid-item:hover img.thumbnail-image {
+  transform: scale(1.05);
   filter: saturate(1.12) brightness(1.06);
 }
 
@@ -1463,11 +1474,26 @@ a:hover {
   position: relative;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.2rem;
+  gap: 1.4rem;
+}
+
+@media (min-width: 993px) {
+  .career-nodes-grid::before {
+    content: "";
+    position: absolute;
+    top: 5.2rem;
+    left: 10%;
+    right: 10%;
+    height: 2px;
+    border-top: 2px dashed rgba(192, 132, 252, 0.38);
+    z-index: 0;
+    pointer-events: none;
+  }
 }
 
 .career-node {
   position: relative;
+  z-index: 1;
   background: rgba(11, 9, 19, 0.9);
   border: 1px solid rgba(192, 132, 252, 0.2);
   border-radius: 18px;
