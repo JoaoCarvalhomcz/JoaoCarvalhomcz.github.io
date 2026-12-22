@@ -67,7 +67,7 @@ listing:
       </div>
       <div class="metric-item">
         <span class="metric-value">Poliglota</span>
-        <span class="metric-label">PT · Inglês B2 · Alemão</span>
+        <span class="metric-label">PT · Inglês B2 · Alemão (Iniciante)</span>
       </div>
     </div>
 
