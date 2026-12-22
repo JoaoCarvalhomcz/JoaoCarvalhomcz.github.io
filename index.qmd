@@ -29,7 +29,7 @@ listing:
     </p>
     <div class="hero-metrics" aria-label="Destaques profissionais">
       <div class="metric-item">
-        <span class="metric-value">3+</span>
+        <span class="metric-value">4+</span>
         <span class="metric-label">Projetos End-to-End</span>
       </div>
       <div class="metric-item">
@@ -57,6 +57,7 @@ listing:
       <a class="btn-ghost" href="assets/CV_Joao_Carvalho_PT.pdf" target="_blank">📄 Baixar CV (PT-BR)</a>
       <a class="btn-ghost" href="curriculo.html">🌎 Resume (PT / EN)</a>
       <a class="btn-ghost" href="https://drive.google.com/drive/folders/1sLCxk2Ohz9tqu3aDtisws3luQFr7nc0k?usp=sharing" target="_blank">🤖 Cursos de IA</a>
+      <a class="btn-ghost" href="https://drive.google.com/drive/folders/17VJmEiTPucpgDL36X4ogHoIfGXIievVB?usp=sharing" target="_blank">🎓 Certificados Udemy</a>
       <a class="btn-ghost" href="https://wa.me/5582991176049" target="_blank">💬 WhatsApp</a>
     </div>
   </div>

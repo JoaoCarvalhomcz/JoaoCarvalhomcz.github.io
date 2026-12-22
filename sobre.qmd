@@ -45,10 +45,17 @@ Busco oportunidade na área de Dados (**Presencial em Maceió - AL, Híbrido ou 
 :::
 
 ::: {.info-card}
-### Cursos e Certificados de Inteligência Artificial
+### Cursos e Certificados de Inteligência Artificial (ADAPTA)
 [Portfólio de certificações e treinamentos complementares em IA]{.info-period}
 
 [Acessar pasta de Cursos de IA (Google Drive) →](https://drive.google.com/drive/folders/1sLCxk2Ohz9tqu3aDtisws3luQFr7nc0k?usp=sharing){.btn .btn-purple target="_blank"}
+:::
+
+::: {.info-card}
+### Certificados Udemy
+[Pasta atualizada com certificados de Ciência de Dados, Machine Learning e Analytics]{.info-period}
+
+[Acessar pasta de Certificados Udemy (Google Drive) →](https://drive.google.com/drive/folders/17VJmEiTPucpgDL36X4ogHoIfGXIievVB?usp=sharing){.btn .btn-purple target="_blank"}
 :::
 
 ---

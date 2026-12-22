@@ -1,0 +1,60 @@
+---
+title: "Risco de Crédito & Redução de Inadimplência (WKD)"
+subtitle: "Auditoria SQL no PostgreSQL, Credit Scoring (6 modelos com 5-Fold CV) e simulação de política de crédito para meta ≤ 25%."
+date: "2026-12-22"
+image: cover.jpg
+categories: [Classificação, SQL, Credit Scoring, Scikit-Learn]
+---
+
+![](cover.jpg){.img-fluid .rounded-3 .mb-3}
+
+```{=html}
+<div class="hero-actions" style="margin-bottom: 1.75rem;">
+  <a class="btn-purple" href="https://github.com/JoaoCarvalhomcz/projeto-credito-wkd" target="_blank">Repositório no GitHub</a>
+  <a class="btn-ghost" href="https://github.com/JoaoCarvalhomcz/projeto-credito-wkd/blob/main/notebooks/01_exploracao_e_limpeza_sql.ipynb" target="_blank">🗄️ Notebook SQL &amp; EDA</a>
+  <a class="btn-ghost" href="https://github.com/JoaoCarvalhomcz/projeto-credito-wkd/blob/main/notebooks/02_modelagem_ml_meta_wkd.ipynb" target="_blank">🤖 Notebook ML &amp; Meta</a>
+  <a class="btn-ghost" href="https://github.com/JoaoCarvalhomcz/projeto-credito-wkd/blob/main/RELATORIO_EXECUTIVO_WKD.md" target="_blank">📑 Relatório Executivo</a>
+</div>
+```
+
+## Contexto e Problema de Negócio
+
+A **WKD** é uma fintech de empréstimos rápidos via aplicativo com foco em transparência. A diretoria reportou inadimplência de **35%** (`30,0%` na amostra histórica de `1.000` contratos do banco) e estabeleceu a meta objetiva de reduzir a inadimplência da carteira aprovada para **pelo menos 25% ($\le 25\%$)** sem inviabilizar o volume de aprovações nem penalizar bons pagadores.
+
+## Abordagem Técnica
+
+* **Engenharia e Auditoria SQL (`sql/bancodados.sql`, `sql/view_credito_enriquecido.sql`, `src/auditoria_sql.py`):** restauração do banco PostgreSQL 16 (`11` tabelas), criação da view `public.vw_credito_bruto` (`LEFT JOIN` de 10 tabelas), mapeamento de ausência de PKs/FKs, isolamento da tabela fictícia `CLIENTES` e detecção de chaves órfãs (`HistoricoCredito = 0` e `Profissao = 999`).
+* **Limpeza e Engenharia de Atributos (`src/pipeline_dados.py`, `01_exploracao_e_limpeza_sql.ipynb`):** correção textual (`'proria'` → `'propria'`), remoção de quebras de linha literais, unificação de sinônimos (`co aplicante`/`co requerente`, `reforma casa`/`reforma`), preservação estratégica da categoria `'Desconhecido'` em `INVESTIMENTOS` (por carregar forte sinal preditivo) e criação de indicadores financeiros (`parcela_estimada`, `log_valor_emprestimo`, `valor_por_idade`, `duracao_por_idade`).
+* **Modelagem sem *Data Leakage* (`src/treinar_modelos.py`, `02_modelagem_ml_meta_wkd.ipynb`):** comparação de **6 algoritmos** (*SVM RBF Calibrado*, *Gradient Boosting*, *Random Forest*, *Extra Trees*, *Regressão Logística L2* e *Balanced*) em `Pipeline` completo com validação cruzada estratificada **5-Fold** (800 contratos de treino) e teste *Hold-out* isolado (200 contratos).
+* **Calibração de Política e Artefato de Produção (`models/modelo_risco_credito_wkd.joblib`):** definição de política em 3 faixas de Probabilidade de Inadimplência ($PD < 0{,}25$, $0{,}25 \le PD < 0{,}36$ e $PD \ge 0{,}36$) e entrega do parecer final em `RELATORIO_EXECUTIVO_WKD.md`.
+
+## Resultados e Principais Achados
+
+| Cenário (Hold-out Teste — 200 contratos) | Taxa de Aprovação | Retenção de Bons Clientes | Inadimplência (Base 30%) | Inadimplência Projetada (Cenário 35%) | Meta ($\le 25\%$) |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Sem Modelo (Política Atual)** | 100,0% | 100,0% | 30,00% | 35,00% | Não atinge |
+| **SVM RBF — Corte Padrão ($PD < 0{,}50$)** | 81,5% | 90,0% | 22,70% | 26,95% | Parcial |
+| **SVM RBF — Corte Recomendado ($PD < 0{,}36$)** | **68,0%** | **77,1%** | **20,59%** | **24,57%** | **Meta Atingida** |
+
+* **Modelo campeão (5-Fold CV):** **SVM (RBF Calibrado)** com `ROC-AUC = 0,7574` e `PR-AUC = 0,5785` no treino (`ROC-AUC = 0,7476` e `PR-AUC = 0,5943` no Hold-out).
+* **Principais achados de risco na EDA:** clientes com menos de `100` em investimentos tiveram **36,0%** de inadimplência (quase o triplo de `>= 1000`, com **12,5%**); já a categoria `'Desconhecido'` apresentou apenas **17,5%**, confirmando que imputar pela moda destruiria sinal real. Prazos mais longos (mediana de 24 meses nos inadimplentes vs. 18 meses nos adimplentes) também elevam significativamente o risco.
+
+![](figures/04_simulacao_politica_credito_wkd.png){.img-fluid .rounded-3 .my-3}
+
+![](figures/03_comparacao_modelos_roc.png){.img-fluid .rounded-3 .my-3}
+
+## Limitações e Próximos Passos
+
+A amostra histórica possui `1.000` contratos (`200` no *Hold-out*), o que amplia a variância das estimativas de corte em cenários de mudança macroeconômica, além de não conter variáveis comportamentais externas (como bureau de crédito e renda comprovada). Como evolução natural, recomenda-se aplicar governança de chaves (`PK`/`FK`/`CHECK`) no PostgreSQL de produção, incorporar variáveis de renda/comprometimento, adicionar explicabilidade individual (SHAP) para justificar recusas no app e monitorar *drift* de probabilidade após a entrada em produção.
+
+## Tecnologias Utilizadas
+
+::: {.badge-row}
+[Python]{.tech-pill}
+[PostgreSQL 16]{.tech-pill}
+[SQL]{.tech-pill}
+[Scikit-Learn]{.tech-pill}
+[Pandas]{.tech-pill}
+[Seaborn / Matplotlib]{.tech-pill}
+[SQLAlchemy]{.tech-pill}
+:::
