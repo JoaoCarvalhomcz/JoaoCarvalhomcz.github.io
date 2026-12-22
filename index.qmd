@@ -18,26 +18,32 @@ listing:
     <img src="assets/profile.jpg" alt="Foto de João Carvalho" class="hero-photo">
   </div>
   <div>
-    <div class="status-pill"><span class="status-dot" aria-hidden="true"></span> Disponível · Presencial (Maceió - AL), Híbrido ou Remoto</div>
+    <div class="hero-top-pills">
+      <div class="status-pill"><span class="status-dot" aria-hidden="true"></span> Disponível · Presencial (Maceió - AL), Híbrido ou Remoto</div>
+      <div class="clock-pill" aria-label="Horário local em Maceió">
+        <span class="clock-ping" aria-hidden="true"></span>
+        <span>Maceió, AL · <strong id="maceio-clock">--:--:--</strong></span>
+      </div>
+    </div>
     <h1 class="hero-title">João Carvalho</h1>
     <div class="hero-subtitle">
       <span class="hero-subtitle-prefix">Dados ·</span>
-      <span class="typewriter-text" id="hero-typewriter" data-words="Ciência de Dados|Análise de Dados|Machine Learning|Python &amp; BI">Ciência de Dados</span><span class="typewriter-cursor" aria-hidden="true"></span>
+      <span class="typewriter-text" id="hero-typewriter" data-words="Ciência de Dados|Análise de Dados|Machine Learning|SQL &amp; Python">Ciência de Dados</span><span class="typewriter-cursor" aria-hidden="true"></span>
     </div>
     <p class="hero-bio">
       Estudante de <strong>Engenharia de Software</strong> (UNIASSELVI) e <strong>Ciência de Dados</strong> (EBAC &amp; Udemy), com experiência prática em organização, tratamento e análise de dados no setor público (SEMGE — Maceió/AL). Desenvolvo soluções ponta a ponta com Python, SQL, BI, Machine Learning e deploy de aplicações web.
     </p>
     <div class="hero-metrics" aria-label="Destaques profissionais">
       <div class="metric-item">
-        <span class="metric-value">4+</span>
+        <span class="metric-value" data-count="4" data-suffix="+">4+</span>
         <span class="metric-label">Projetos End-to-End</span>
       </div>
       <div class="metric-item">
-        <span class="metric-value">2 Anos</span>
+        <span class="metric-value" data-count="2" data-suffix=" Anos">2 Anos</span>
         <span class="metric-label">Experiência em Dados</span>
       </div>
       <div class="metric-item">
-        <span class="metric-value">2 Idiomas</span>
+        <span class="metric-value" data-count="2" data-suffix=" Idiomas">2 Idiomas</span>
         <span class="metric-label">Inglês B2 · Alemão</span>
       </div>
       <div class="metric-item">
@@ -52,16 +58,20 @@ listing:
       <span>🌐 Inglês B2 · Alemão (Iniciante)</span>
     </div>
     <div class="hero-actions">
-      <a class="btn-purple" href="https://www.linkedin.com/in/jo%C3%A3o-carvalho-953709232/" target="_blank">LinkedIn</a>
-      <a class="btn-purple" href="https://github.com/JoaoCarvalhomcz" target="_blank">GitHub</a>
-      <a class="btn-ghost" href="assets/CV_Joao_Carvalho_PT.pdf" target="_blank">📄 Baixar CV (PT-BR)</a>
-      <a class="btn-ghost" href="curriculo.html">🌎 Resume (PT / EN)</a>
-      <a class="btn-ghost" href="https://drive.google.com/drive/folders/1sLCxk2Ohz9tqu3aDtisws3luQFr7nc0k?usp=sharing" target="_blank">🤖 Cursos de IA</a>
-      <a class="btn-ghost" href="https://drive.google.com/drive/folders/17VJmEiTPucpgDL36X4ogHoIfGXIievVB?usp=sharing" target="_blank">🎓 Certificados Udemy</a>
-      <a class="btn-ghost" href="https://wa.me/5582991176049" target="_blank">💬 WhatsApp</a>
+      <a class="btn-purple magnetic" href="https://www.linkedin.com/in/jo%C3%A3o-carvalho-953709232/" target="_blank">LinkedIn</a>
+      <a class="btn-purple magnetic" href="https://github.com/JoaoCarvalhomcz" target="_blank">GitHub</a>
+      <a class="btn-ghost magnetic" href="assets/CV_Joao_Carvalho_PT.pdf" target="_blank">📄 Baixar CV (PT-BR)</a>
+      <a class="btn-ghost magnetic" href="curriculo.html">🌎 Resume (PT / EN)</a>
+      <a class="btn-ghost magnetic" href="https://drive.google.com/drive/folders/1sLCxk2Ohz9tqu3aDtisws3luQFr7nc0k?usp=sharing" target="_blank">🤖 Certificados de Inteligência Artificial</a>
+      <a class="btn-ghost magnetic" href="https://drive.google.com/drive/folders/17VJmEiTPucpgDL36X4ogHoIfGXIievVB?usp=sharing" target="_blank">🎓 Certificados Udemy</a>
+      <a class="btn-ghost magnetic" href="https://wa.me/5582991176049" target="_blank">💬 WhatsApp</a>
     </div>
   </div>
 </section>
+```
+
+```{=html}
+<div class="section-eyebrow">$ ls projetos/ --destaque</div>
 ```
 
 ## Projetos em Destaque {.section-heading}
@@ -69,11 +79,70 @@ listing:
 ::: {#featured-projects}
 :::
 
-[Ver catálogo completo de projetos →](projetos.qmd){.btn .btn-outline-primary .mt-2}
+[Ver catálogo completo de projetos →](projetos.qmd){.btn .btn-outline-primary .mt-2 .magnetic}
+
+```{=html}
+<div class="section-eyebrow">$ cat stack.yml</div>
+```
 
 ## Competências Técnicas {.section-heading}
 
 ```{=html}
+<div class="stack-marquee" aria-label="Principais tecnologias">
+  <div class="stack-track stack-track--a">
+    <span class="marquee-pill">Python</span>
+    <span class="marquee-pill">SQL</span>
+    <span class="marquee-pill">PostgreSQL</span>
+    <span class="marquee-pill">Pandas</span>
+    <span class="marquee-pill">NumPy</span>
+    <span class="marquee-pill">Scikit-learn</span>
+    <span class="marquee-pill">XGBoost</span>
+    <span class="marquee-pill">TensorFlow</span>
+    <span class="marquee-pill">Keras</span>
+    <span class="marquee-pill">Power BI</span>
+    <span class="marquee-pill">Looker Studio</span>
+    <span class="marquee-pill">Git &amp; GitHub</span>
+    <span class="marquee-pill">Python</span>
+    <span class="marquee-pill">SQL</span>
+    <span class="marquee-pill">PostgreSQL</span>
+    <span class="marquee-pill">Pandas</span>
+    <span class="marquee-pill">NumPy</span>
+    <span class="marquee-pill">Scikit-learn</span>
+    <span class="marquee-pill">XGBoost</span>
+    <span class="marquee-pill">TensorFlow</span>
+    <span class="marquee-pill">Keras</span>
+    <span class="marquee-pill">Power BI</span>
+    <span class="marquee-pill">Looker Studio</span>
+    <span class="marquee-pill">Git &amp; GitHub</span>
+  </div>
+  <div class="stack-track stack-track--b">
+    <span class="marquee-pill">Flask</span>
+    <span class="marquee-pill">Streamlit / Dash</span>
+    <span class="marquee-pill">Plotly</span>
+    <span class="marquee-pill">Seaborn</span>
+    <span class="marquee-pill">Matplotlib</span>
+    <span class="marquee-pill">Tableau</span>
+    <span class="marquee-pill">BigQuery</span>
+    <span class="marquee-pill">Apache Spark</span>
+    <span class="marquee-pill">MLflow</span>
+    <span class="marquee-pill">Airflow</span>
+    <span class="marquee-pill">n8n</span>
+    <span class="marquee-pill">APIs &amp; Scraping</span>
+    <span class="marquee-pill">Flask</span>
+    <span class="marquee-pill">Streamlit / Dash</span>
+    <span class="marquee-pill">Plotly</span>
+    <span class="marquee-pill">Seaborn</span>
+    <span class="marquee-pill">Matplotlib</span>
+    <span class="marquee-pill">Tableau</span>
+    <span class="marquee-pill">BigQuery</span>
+    <span class="marquee-pill">Apache Spark</span>
+    <span class="marquee-pill">MLflow</span>
+    <span class="marquee-pill">Airflow</span>
+    <span class="marquee-pill">n8n</span>
+    <span class="marquee-pill">APIs &amp; Scraping</span>
+  </div>
+</div>
+
 <div class="skills-grid">
   <div class="skill-box">
     <h3>Principais Competências</h3>
@@ -133,6 +202,10 @@ listing:
 </div>
 ```
 
+```{=html}
+<div class="section-eyebrow">$ git log --experiencia --oneline</div>
+```
+
 ## Trajetória & Formação {.section-heading}
 
 ```{=html}
@@ -145,4 +218,4 @@ listing:
 </div>
 ```
 
-[Ver experiência completa, formação e certificados →](sobre.qmd){.btn .btn-outline-primary .mt-1}
+[Ver experiência completa, formação e certificados →](sobre.qmd){.btn .btn-outline-primary .mt-1 .magnetic}

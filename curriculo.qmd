@@ -8,7 +8,7 @@ toc: false
 <div class="hero-actions no-print" style="margin-bottom: 1.5rem;">
   <a class="btn-purple" href="assets/CV_Joao_Carvalho_PT.pdf" target="_blank">📄 Baixar CV Original (PDF — PT-BR)</a>
   <button class="btn-ghost" onclick="window.print()" style="cursor:pointer;">🖨️ Salvar / Imprimir esta aba como PDF</button>
-  <a class="btn-ghost" href="https://drive.google.com/drive/folders/1sLCxk2Ohz9tqu3aDtisws3luQFr7nc0k?usp=sharing" target="_blank">🤖 Cursos de IA</a>
+  <a class="btn-ghost" href="https://drive.google.com/drive/folders/1sLCxk2Ohz9tqu3aDtisws3luQFr7nc0k?usp=sharing" target="_blank">🤖 Certificados de Inteligência Artificial</a>
   <a class="btn-ghost" href="https://drive.google.com/drive/folders/17VJmEiTPucpgDL36X4ogHoIfGXIievVB?usp=sharing" target="_blank">🎓 Certificados Udemy</a>
 </div>
 ```
@@ -54,7 +54,7 @@ Estudante de Engenharia de Software e Ciência de Dados, com experiência em org
 
 #### Idiomas & Informações Adicionais
 * **Idiomas:** Inglês (B2) · Alemão (Iniciante)
-* **Cursos de IA (ADAPTA):** [Ver certificados](https://drive.google.com/drive/folders/1sLCxk2Ohz9tqu3aDtisws3luQFr7nc0k?usp=sharing)
+* **Certificados de Inteligência Artificial (ADAPTA):** [Ver certificados](https://drive.google.com/drive/folders/1sLCxk2Ohz9tqu3aDtisws3luQFr7nc0k?usp=sharing)
 * **Certificados Udemy:** [Ver certificados](https://drive.google.com/drive/folders/17VJmEiTPucpgDL36X4ogHoIfGXIievVB?usp=sharing)
 * **Disponibilidade:** Trabalho Presencial (Maceió - AL), Híbrido ou Remoto.
 
@@ -99,7 +99,7 @@ Software Engineering and Data Science student with hands-on experience in data o
 
 #### Languages & Additional Info
 * **Languages:** Portuguese (Native) · English (B2 — Upper Intermediate) · German (Beginner)
-* **AI Courses & Certificates (ADAPTA):** [View Certificates](https://drive.google.com/drive/folders/1sLCxk2Ohz9tqu3aDtisws3luQFr7nc0k?usp=sharing)
+* **Artificial Intelligence Certificates (ADAPTA):** [View Certificates](https://drive.google.com/drive/folders/1sLCxk2Ohz9tqu3aDtisws3luQFr7nc0k?usp=sharing)
 * **Udemy Certificates:** [View Certificates](https://drive.google.com/drive/folders/17VJmEiTPucpgDL36X4ogHoIfGXIievVB?usp=sharing)
 * **Availability:** On-site (Maceió - AL), Hybrid, or Remote.
 

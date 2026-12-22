@@ -757,3 +757,266 @@ a:hover {
     transform: none !important;
   }
 }
+
+
+/* =====================================================================
+ * Enhanced Motion & Atmosphere (Inspired by Modern Dark Tech Portfolios)
+ * ===================================================================== */
+
+/* 1. Top Scroll Progress Bar */
+.scroll-progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  z-index: 2000;
+  pointer-events: none;
+  background: linear-gradient(90deg, #7e22ce 0%, #a855f7 50%, #e9d5ff 100%);
+  box-shadow: 0 0 14px rgba(168, 85, 247, 0.8);
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+  will-change: transform;
+}
+
+/* 2. Global Ambient Cursor Glow */
+.global-cursor-glow {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    520px circle at var(--cursor-x, 50%) var(--cursor-y, -20%),
+    rgba(168, 85, 247, 0.085),
+    transparent 65%
+  );
+  transition: opacity 0.3s ease;
+}
+
+/* 3. Ambient Drifting Data Science Code Layer */
+.site-code-rain {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 46vh;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.76rem;
+  line-height: 2.3;
+  color: rgba(192, 132, 252, 0.065);
+  white-space: nowrap;
+  user-select: none;
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, rgba(0, 0, 0, 0.55) 55%, transparent 100%);
+  mask-image: linear-gradient(180deg, #000 0%, rgba(0, 0, 0, 0.55) 55%, transparent 100%);
+}
+
+.code-rain-line {
+  display: block;
+  will-change: transform;
+  animation: codeDrift 42s linear infinite;
+}
+
+.code-rain-line:nth-child(even) {
+  animation-direction: reverse;
+  animation-duration: 50s;
+}
+
+@keyframes codeDrift {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-28%);
+  }
+}
+
+/* Keep main content above ambient layers */
+#quarto-content,
+.navbar,
+.nav-footer {
+  position: relative;
+  z-index: 2;
+}
+
+/* 4. Hero Top Pills & Live Maceió Clock */
+.hero-top-pills {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.85rem;
+}
+
+.hero-top-pills .status-pill {
+  margin-bottom: 0;
+}
+
+.clock-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.76rem;
+  color: #d1d5db;
+  background: rgba(18, 18, 31, 0.85);
+  border: 1px solid var(--border-subtle);
+  border-radius: 999px;
+  padding: 0.3rem 0.8rem;
+}
+
+.clock-pill strong {
+  color: var(--purple-soft);
+  font-weight: 600;
+}
+
+.clock-ping {
+  position: relative;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #c084fc;
+  box-shadow: 0 0 8px rgba(192, 132, 252, 0.9);
+}
+
+.clock-ping::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(192, 132, 252, 0.7);
+  animation: clockRipple 2.2s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+@keyframes clockRipple {
+  0% {
+    transform: scale(0.6);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scale(2.1);
+    opacity: 0;
+  }
+}
+
+/* 5. Terminal Eyebrows */
+.section-eyebrow {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.76rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: var(--purple-soft);
+  opacity: 0.85;
+  margin-top: 2.3rem;
+  margin-bottom: 0.15rem;
+}
+
+.section-eyebrow + .section-heading,
+.section-eyebrow + section > .section-heading {
+  margin-top: 0.2rem !important;
+}
+
+/* 6. Dual-Track Infinite Tech Stack Marquee */
+.stack-marquee {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  padding: 0.85rem 0 1.4rem 0;
+  margin-bottom: 0.5rem;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 8%, #000 92%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 8%, #000 92%, transparent 100%);
+}
+
+.stack-track {
+  display: flex;
+  gap: 0.65rem;
+  width: max-content;
+  will-change: transform;
+}
+
+.stack-track--a {
+  animation: stackScroll 34s linear infinite;
+}
+
+.stack-track--b {
+  animation: stackScroll 40s linear infinite reverse;
+}
+
+.stack-marquee:hover .stack-track {
+  animation-play-state: paused;
+}
+
+@keyframes stackScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.42rem 0.95rem;
+  border-radius: 999px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #e9d5ff;
+  background: linear-gradient(145deg, rgba(22, 18, 38, 0.95), rgba(14, 12, 24, 0.95));
+  border: 1px solid rgba(168, 85, 247, 0.3);
+  white-space: nowrap;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.marquee-pill:hover {
+  transform: translateY(-3px);
+  border-color: var(--purple-soft);
+  box-shadow: 0 6px 18px rgba(168, 85, 247, 0.28);
+  color: #ffffff;
+}
+
+/* 7. Magnetic Micro-Pull & Subtle 3D Card Tilt */
+.magnetic {
+  translate: var(--mag-x, 0px) var(--mag-y, 0px);
+  transition: translate 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.18s ease,
+              box-shadow 0.18s ease,
+              border-color 0.18s ease,
+              background-color 0.18s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .quarto-grid-item.tilt-active {
+    transform: perspective(950px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(-6px);
+  }
+  .skill-box.tilt-active {
+    transform: perspective(950px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(-4px);
+  }
+}
+
+@media (max-width: 900px) {
+  .hero-top-pills {
+    justify-content: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .code-rain-line,
+  .stack-track--a,
+  .stack-track--b,
+  .clock-ping::after {
+    animation: none !important;
+  }
+  .global-cursor-glow {
+    display: none !important;
+  }
+  .magnetic {
+    translate: 0 0 !important;
+  }
+}
